@@ -1,4 +1,6 @@
-## Prerequisite steps for interacting with AWS ECR repository - pushing, pulling, deleting images
+## Prerequisite steps 
+
+Required for for interacting with AWS ECR repository, ie pushing, pulling, deleting images
 
 1. Check your terminal session is logged into the correct AWS profile, `aws configure list`.
 2. Next log into ECR via AWS passing the login details to Docker, run:
