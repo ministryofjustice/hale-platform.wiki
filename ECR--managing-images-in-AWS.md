@@ -18,7 +18,9 @@ You should see a following response say you are authorised and logged in. Now yo
 
 For example, for the `hale-platform-dev` namespace you would type `aws ecr list-images --repository-name jotw-content-devs/hale-platform-dev-ecr`
 
-## Push an image to ECR (using our dev namespace as an example)
+## Push an image to ECR
+
+_Here we use our dev namespace as an example._
 
 1. Build the image on your local machine. This can be done either via running `make build` or manually building using `docker build <name> .`. Either way, when you type `docker images` you should see the image in the list.
 2. Tag the image. docker tag  `<local image name> 754256621582.dkr.ecr.eu-west-2.amazonaws.com/jotw-content-devs/hale-platform-dev-ecr:<image name>`
