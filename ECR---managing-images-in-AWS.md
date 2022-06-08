@@ -3,9 +3,9 @@
 1. `aws configure list` to check and make sure your terminal session is logged into the correct AWS profile.
 2. Next log into ECR Run 
 
-`aws ecr get-login-password --region eu-west-2 \
-    | docker login --username AWS --password-stdin \
-    754256621582.dkr.ecr.eu-west-2.amazonaws.com`
+> aws ecr get-login-password --region eu-west-2 \
+>     | docker login --username AWS --password-stdin \
+>     754256621582.dkr.ecr.eu-west-2.amazonaws.com
 
 You should see a following response say you are authorised and logged in. Now you're ready to push, pull, delete images from our repo.
 
