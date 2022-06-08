@@ -1,4 +1,4 @@
-## Prerequisite steps for pushing/pulling images in our ECR repo.
+## Prerequisite steps for interacting with AWS ECR repository - pushing, pulling, deleting images
 
 1. Check your terminal session is logged into the correct AWS profile, `aws configure list`.
 2. Next log into ECR via AWS passing the login details to Docker, run:
@@ -11,7 +11,8 @@ You should see a following response say you are authorised and logged in. Now yo
 
 ## List all images stored in ECR
 
-`aws ecr list-images --repository-name <name here>`
+1. Make sure you are logged into the correct AWS profile.
+2. In terminal run `aws ecr list-images --repository-name <name here>`.
 
 For example, for the `hale-platform-dev` namespace you would type `jotw-content-devs/hale-platform-dev-ecr`
 
