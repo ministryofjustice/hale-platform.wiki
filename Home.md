@@ -1,1 +1,1 @@
-Welcome to the hale-platform wiki!
+Here is a basic record of common tasks related to managing the hale platform.
