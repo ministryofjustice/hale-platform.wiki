@@ -1,7 +1,7 @@
 ## Prerequisite steps for pushing/pulling images in our ECR repo.
 
-1. `aws configure list` to check and make sure your terminal session is logged into the correct AWS profile.
-2. Next log into ECR Run 
+1. Check your terminal session is logged into the correct AWS profile, `aws configure list`.
+2. Next log into ECR via AWS passing the login details to Docker
 
 > aws ecr get-login-password --region eu-west-2 \
 >     | docker login --username AWS --password-stdin \
