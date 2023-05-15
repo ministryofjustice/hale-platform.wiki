@@ -1,11 +1,10 @@
-Here is a basic record of common tasks related to managing the hale platform.
+Overview
 
+The Hale Platform is a [WordPress Multisite](https://www.smashingmagazine.com/2020/01/complete-guide-wordpress-multisite/#:~:text=WordPress%20Multisite%20is%20a%20popular,websites%20from%20a%20single%20dashboard.) instance running on kubernetes.
 
-## Cheatsheet
+Its key components are made up of:
 
-List out all the secrets in your Kubernetes namespace
-<br>`kubectl get secrets`
+- A NGINX container and a WordPress/PHP-FPM container running in a pod.
+- A connection to RDS that uses a MariaDB database.
+- A s3 bucket to hold documents and images uploaded to the site.
 
-Show/decode a specific secret
-<br>`cloud-platform decode-secret -n <namespace> -s <secret name>`, ie:
-<br>`cloud-platform decode-secret -n hale-platform-dev -s ecr-repo-hale-platform-dev`
