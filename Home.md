@@ -15,4 +15,5 @@ Server-side caching has been added to the NGINX sidecar configuration.
 
 Pod architecture
 
-![Pods](https://github.com/ministryofjustice/hale-platform/assets/5774481/a5aa4264-d728-4b54-832a-2982ae6f1548)
+![Pods (1)](https://github.com/ministryofjustice/hale-platform/assets/5774481/a694d628-a7b5-4b1c-b69a-c41174bea44b)
+
