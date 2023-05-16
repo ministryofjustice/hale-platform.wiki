@@ -12,3 +12,7 @@ Its key components are made up of:
 Server-side caching has been added to the NGINX sidecar configuration. 
 
 ![Blank diagram (2)](https://github.com/ministryofjustice/hale-platform/assets/5774481/60efedc8-e10c-4ce7-904a-36aec6f29753)
+
+Pod architecture
+
+![Pods](https://github.com/ministryofjustice/hale-platform/assets/5774481/a5aa4264-d728-4b54-832a-2982ae6f1548)
