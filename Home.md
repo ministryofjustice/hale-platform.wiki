@@ -1,10 +1,14 @@
-Overview
+# Overview
 
 The Hale Platform is a [WordPress Multisite](https://www.smashingmagazine.com/2020/01/complete-guide-wordpress-multisite/#:~:text=WordPress%20Multisite%20is%20a%20popular,websites%20from%20a%20single%20dashboard.) instance running on kubernetes.
 
 Its key components are made up of:
 
-- A NGINX container and a WordPress/PHP-FPM container running in a pod.
-- A connection to RDS that uses a MariaDB database.
-- A s3 bucket to hold documents and images uploaded to the site.
+- A pod with two containers - an NGINX sidecar container and a WordPress/PHP-FPM container.
+- A service that routes to the pods on port 8080.
+- A connection to a single RDS instance that uses a MariaDB database. All sites are on this DB instance.
+- A single s3 bucket to hold all documents and images uploaded to the sites.
 
+Server-side caching has been added to the NGINX sidecar configuration. 
+
+![Blank diagram (2)](https://github.com/ministryofjustice/hale-platform/assets/5774481/60efedc8-e10c-4ce7-904a-36aec6f29753)
