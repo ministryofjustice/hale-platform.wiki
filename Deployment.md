@@ -1,5 +1,10 @@
 The Hale Platform can be deployed into four environments, `prod`, `staging`, `dev` and `demo`. These environments are represented by branches in this repo and by merging your code into these branches you will trigger a build and deployment.
 
+To deploy into each environment we use GitActions. This actions are configured in our [cd.yaml file](https://github.com/ministryofjustice/hale-platform/blob/main/.github/workflows/cd.yaml). Here is an example of what the deployment interface looks like:
+
+<img width="1144" alt="Screenshot 2023-05-17 at 13 55 51" src="https://github.com/ministryofjustice/hale-platform/assets/5774481/f878ff20-99ca-46a5-9080-b3eade57eb54">
+
+
 ## Deploy to staging or production
 
 Merge or push code to the `main` branch. This will trigger first a deployment to staging. You will then have to go into the GitActions tab and  approve the deployment out to production manually.
