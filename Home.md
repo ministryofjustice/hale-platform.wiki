@@ -1,6 +1,6 @@
 # Overview
 
-The Hale Platform is a WordPress Multisite instance running on kubernetes. It hosts multiple WordPress websites. 
+The Hale Platform is a WordPress Multisite instance running on kubernetes.
 
 Key components are made up of:
 
@@ -26,4 +26,6 @@ Both containers are official DockerHub images but have been modified to work wit
 
 ## Multisite configurations
 
-In order to launch a WordPress Multisite instance we need to modify the [WordPress official image](https://hub.docker.com/_/wordpress).
+In order to launch the site as a WordPress Multisite instance, we need to add our [own script](https://github.com/ministryofjustice/hale-platform/blob/main/opt/scripts/config.sh) to the [WordPress official image](https://hub.docker.com/_/wordpress) entrypoint which allows us to add in everything that turns a normal WP site into a multisite. It is added in the image under [entrypoint](https://github.com/ministryofjustice/hale-platform/blob/main/wp.dockerfile#L71).
+
+Any variables or secrets required for the application to work, are loaded in by GitActions via a Helm chart.
