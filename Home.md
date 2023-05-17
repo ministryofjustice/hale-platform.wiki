@@ -18,3 +18,8 @@ Pod architecture
 ![Pods (1)](https://github.com/ministryofjustice/hale-platform/assets/5774481/a694d628-a7b5-4b1c-b69a-c41174bea44b)
 
 We use two containers per pod. One is an NGINX sidecar container and second is the WordPress container running PHP-FPM. The NGINX sidecar container is required as it needs to mount in the same directory as WordPress and direct site specific traffic to PHP-FPM running in front of WordPress. We need PHP-FPM as NGINX cannot process PHP natively.
+
+The two images used to create both containers are:
+
+- [NGINX](https://github.com/ministryofjustice/hale-platform/blob/main/nginx.dockerfile)
+- [https://github.com/ministryofjustice/hale-platform/blob/main/wp.dockerfile](WordPress)
