@@ -1,10 +1,12 @@
 # Overview
 
-The Hale Platform is a WordPress Multisite instance that runs both locally and in CloudPlatforms. If run locally, it uses Docker containers. If run in any of the CloudPlatforms environments it runs on Kubernetes.
+The Hale Platform is a WordPress Multisite instance that runs both locally and in CloudPlatforms. 
 
-This wiki focuses on the CloudPlatforms environments but will have a dedicated section to local development.
+This wiki guidance focuses on the CloudPlatforms architecture. For guidance around using the platform locally, go to the [local development](https://github.com/ministryofjustice/hale-platform/wiki/Local-development) page.
 
-Key components are made up of:
+## Key components
+
+When running on kubernetes, the key components are made up of:
 
 - A pod with two containers - an NGINX sidecar container and a WordPress/PHP-FPM container.
 - A service that routes to the pods on port 8080.
