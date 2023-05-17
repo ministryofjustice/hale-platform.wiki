@@ -13,13 +13,17 @@ Server-side caching has been added to the NGINX sidecar configuration.
 
 ![Blank diagram (2)](https://github.com/ministryofjustice/hale-platform/assets/5774481/60efedc8-e10c-4ce7-904a-36aec6f29753)
 
-Pod architecture
+## Pod architecture
 
 ![Pods (1)](https://github.com/ministryofjustice/hale-platform/assets/5774481/a694d628-a7b5-4b1c-b69a-c41174bea44b)
 
 We use two containers per pod. One is an NGINX sidecar container and second is the WordPress container running PHP-FPM. The NGINX sidecar container is required as it needs to mount in the same directory as WordPress and direct site specific traffic to PHP-FPM running in front of WordPress. We need PHP-FPM as NGINX cannot process PHP natively.
 
-The two images used to create both containers are:
+Both containers are official DockerHub images but have been modified to work with multisite, and are located in the root directory of hale-platform.
 
 - [NGINX](https://github.com/ministryofjustice/hale-platform/blob/main/nginx.dockerfile)
-- [https://github.com/ministryofjustice/hale-platform/blob/main/wp.dockerfile](WordPress)
+- [WordPress](https://github.com/ministryofjustice/hale-platform/blob/main/wp.dockerfile)
+
+## Multisite configurations
+
+In order to launch a WordPress Multisite instance we need to modify the [WordPress official image](https://hub.docker.com/_/wordpress).
