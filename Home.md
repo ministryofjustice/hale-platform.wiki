@@ -2,7 +2,7 @@
 
 The Hale Platform is a WordPress Multisite instance that runs both locally and in CloudPlatforms. 
 
-This wiki guidance will focus on the CloudPlatforms architecture. For guidance around using the platform locally, go to the [local development](https://github.com/ministryofjustice/hale-platform/wiki/Local-development) page.
+This wiki guidance will focus on the CloudPlatforms architecture. For guidance on using the platform locally, go to the [local development](https://github.com/ministryofjustice/hale-platform/wiki/Local-development) page.
 
 ## Key components
 
