@@ -1,6 +1,8 @@
 # Overview
 
-The Hale Platform is a WordPress Multisite instance that runs both locally and in CloudPlatforms. If run locally it uses Docker containers. If run in any of the CloudPlatforms environments it runs on Kubernetes.
+The Hale Platform is a WordPress Multisite instance that runs both locally and in CloudPlatforms. If run locally, it uses Docker containers. If run in any of the CloudPlatforms environments it runs on Kubernetes.
+
+This wiki focuses on the CloudPlatforms environments but will have a dedicated section to local development.
 
 Key components are made up of:
 
