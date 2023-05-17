@@ -7,7 +7,7 @@ To deploy into each environment we use GitActions. This actions are configured i
 
 ## Deploy to staging or production
 
-Merge or push code to the `main` branch. This will trigger first a deployment to staging. You will then have to go into the GitActions tab and  approve the deployment out to production manually.
+Merge or push code to the `main` branch. This will trigger a deployment to staging. To then deploy to production, you will then have to manually go into the GitActions tab and approve the deployment out to the production environment.
 
 ## Deploy to dev or demo
 
