@@ -34,4 +34,12 @@ In your terminal run `helm list`. You should see a timestamp that corresponds to
 4. Edit the `composer.json` file: Change to `"ministryofjustice/wp-hale": "dev-[branch name]",` which is on line 38 at time of writing.
 5. Ensure you are on the VPN.
 6. Run `Composer update` in the root of this repo, save and push your changes up.
-7. To continue work on the development branch, you will need to re-clone the Hale repo and pick up from where you left off.  
+7. To continue work on the development branch, you will need to re-clone the Hale repo and pick up from where you left off. 
+
+## Deployment Secrets and Variables
+The build and deployment git action relies on Github secrets and variables.
+
+| Secret/Variable Name  | Type | Generated/Manual |
+| ------------- | ------------- | --------- |
+| Content Cell  | Content Cell  | --------- |
+| Content Cell  | Content Cell  | --------- |
