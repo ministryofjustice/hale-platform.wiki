@@ -28,9 +28,10 @@ In your terminal run `helm list`. You should see a timestamp that corresponds to
 
 ## Steps to deploy a development branch to Demo without creating a new release
 
-1. Push the development branch in the Hale repo to github.
+1. Push the development branch in the Hale repo to github.  
 2. Run [CircleCI pp satis](https://app.circleci.com/pipelines/github/ministryofjustice/pp-satis-config) which loads the plugin or theme into our Composer repository.
 3. Switch to the `demo` branch of this repo.
 4. Edit the `composer.json` file: Change to `"ministryofjustice/wp-hale": "dev-[branch name]",` which is on line 38 at time of writing.
 5. Ensure you are on the VPN.
 6. Run `Composer update` in the root of this repo, save and push your changes up.
+7. To continue work on the development branch, you will need to re-clone the Hale repo and pick up from where you left off.  
