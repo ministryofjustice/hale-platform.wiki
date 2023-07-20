@@ -54,6 +54,17 @@ Most of secrets/variables for each environment are named the same where possible
 | WORDPRESS_ADMIN_EMAIL           | Secret    | Manual           |
 | WORDPRESS_ADMIN_PASSWORD        | Secret    | Manual           |
 | WORDPRESS_ADMIN_USER            | Secret    | Manual           |
+| WORDPRESS_AUTH_KEY_FILE         | Secret    | Manual           |
+| WORDPRESS_AUTH_SALT_FILE        | Secret    | Manual           |
+| WORDPRESS_DB_HOST               | Secret    | Manual           |
+| WORDPRESS_DB_NAME               | Secret    | Manual           |
+| WORDPRESS_DB_PASSWORD           | Secret    | Manual           |
+| WORDPRESS_DB_USER               | Secret    | Manual           |
+| WORDPRESS_LOGGED_IN_KEY_FILE    | Secret    | Manual           |
+| WORDPRESS_LOGGED_IN_SALT_FILE   | Secret    | Manual           |
+| WORDPRESS_NONCE_KEY_FILE        | Secret    | Manual           |
+| WORDPRESS_NONCE_SALT_FILE       | Secret    | Manual           |
 | WORDPRESS_SECURE_AUTH_KEY_FILE  | Secret    | Manual           |
 | WORDPRESS_SECURE_AUTH_SALT_FILE | Secret    | Manual           |
+| ENV_TYPE                        | Variable  | Manual           |
 
