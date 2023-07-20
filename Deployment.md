@@ -41,10 +41,19 @@ The build and deployment git action relies on Github secrets and variables. Most
 
 Most of secrets/variables for each environment are named the same where possible. Then on deployment it uses GitHub environments to determine which the value to use. This means we can use the same deploy code for all environments making it easier to maintain. Unfortunately due restrictions with the Cloud Platform (Hosting Platform) when the same github repo is being using for multiple namespaces (dev, staging etc..) ecr secrets/variables names are required to have a prefix which has meant that there has to be a workflow job for each environment (we are hoping we can find a way around this in the future).  
 
-| Secret/Variable Name | Type      | Generated/Manual |
-| -------------        | --------- | ---------        |
-| ECR_NAME             | Secret    | Generated        |
-| ECR_URL              | Secret    | Generated        |
-| KUBE_CERT            | Secret    | Generated        |
-| KUBE_CLUSTER         | Secret    | Generated        |
-| KUBE_NAMESPACE       | Secret    | Generated        |
+| Secret/Variable Name            | Type      | Generated/Manual |
+| -------------                   | --------- | ---------        |
+| ECR_NAME                        | Secret    | Generated        |
+| ECR_URL                         | Secret    | Generated        |
+| KUBE_CERT                       | Secret    | Generated        |
+| KUBE_CLUSTER                    | Secret    | Generated        |
+| KUBE_NAMESPACE                  | Secret    | Generated        |
+| KUBE_TOKEN                      | Secret    | Generated        |
+| S3_UPLOADS_BUCKET               | Secret    | Manual           |
+| S3_UPLOADS_REGION               | Secret    | Manual           |
+| WORDPRESS_ADMIN_EMAIL           | Secret    | Manual           |
+| WORDPRESS_ADMIN_PASSWORD        | Secret    | Manual           |
+| WORDPRESS_ADMIN_USER            | Secret    | Manual           |
+| WORDPRESS_SECURE_AUTH_KEY_FILE  | Secret    | Manual           |
+| WORDPRESS_SECURE_AUTH_SALT_FILE | Secret    | Manual           |
+
