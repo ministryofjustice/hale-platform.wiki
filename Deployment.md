@@ -22,7 +22,8 @@ In your terminal run `helm list`. You should see a timestamp that corresponds to
 1. Make sure plugin or hale theme has changes merged into that repo's main branch.
 2. Make sure the version has been updated and new release created.
 3. Run [CircleCI pp satis](https://app.circleci.com/pipelines/github/ministryofjustice/pp-satis-config) which loads the plugin or theme into our Composer repository.
-4. Run `Composer update` in the root of this repo, save and push your changes up to your target branch you wish to deploy to.
+4. Make an empty commit in the `main` branch using the command `git commit --allow-empty -m "<message>" `
+  - e.g. `git commit --allow-empty -m "Hale version 3.10.1 deploy" `
 5. If pushing to production, you will need to approve manually the deployment from staging to production in GitActions.
 
 
