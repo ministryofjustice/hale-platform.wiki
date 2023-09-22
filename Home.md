@@ -30,7 +30,7 @@ Both containers are official DockerHub images but have been modified to work wit
 
 ## Microservices
 
-See what microservices we run alongside this application.
+See what [microservices](https://github.com/ministryofjustice/hale-platform/wiki/Microservices) we run alongside this application.
 
 ## Multisite configurations
 
