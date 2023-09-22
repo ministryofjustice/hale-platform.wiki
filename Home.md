@@ -28,6 +28,10 @@ Both containers are official DockerHub images but have been modified to work wit
 - [NGINX](https://github.com/ministryofjustice/hale-platform/blob/main/nginx.dockerfile)
 - [WordPress](https://github.com/ministryofjustice/hale-platform/blob/main/wp.dockerfile)
 
+## Microservices
+
+See what microservices we run alongside this application.
+
 ## Multisite configurations
 
 In order to launch the site as a WordPress Multisite instance, we need to add our [own script](https://github.com/ministryofjustice/hale-platform/blob/main/opt/scripts/config.sh) to the [WordPress official image](https://hub.docker.com/_/wordpress) entrypoint which allows us to add in everything that turns a normal WP site into a multisite. It is added in the image under [entrypoint](https://github.com/ministryofjustice/hale-platform/blob/main/wp.dockerfile#L71).
