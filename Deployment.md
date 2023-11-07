@@ -21,7 +21,6 @@ In your terminal run `helm list`. You should see a timestamp that corresponds to
 
 1. Make sure plugin or hale theme has changes merged into that repo's main branch.
 2. Make sure the version has been updated and new release created.
-3. Run [CircleCI pp satis](https://app.circleci.com/pipelines/github/ministryofjustice/pp-satis-config) which loads the plugin or theme into our Composer repository.
 4. Make an empty commit in the `main` branch using the command `git commit --allow-empty -m "<message>" `
   - e.g. `git commit --allow-empty -m "Hale version 3.10.1 deploy" `
 5. If pushing to production, you will need to approve manually the deployment from staging to production in GitActions.
@@ -30,7 +29,6 @@ In your terminal run `helm list`. You should see a timestamp that corresponds to
 ## Steps to deploy a development branch to Demo without creating a new release
 
 1. Push the development branch in the Hale repo to github.  
-2. Run [CircleCI pp satis](https://app.circleci.com/pipelines/github/ministryofjustice/pp-satis-config) which loads the plugin or theme into our Composer repository.
 3. Switch to the `demo` branch of this repo.
 4. Edit the `composer.json` file: Change to `"ministryofjustice/wp-hale": "dev-[branch name]",` which is on line 38 at time of writing.
 5.  Make an empty commit in the `demo` branch using the command `git commit --allow-empty -m "<message>" `
