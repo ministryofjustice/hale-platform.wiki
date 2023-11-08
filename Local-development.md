@@ -1,4 +1,4 @@
-## Setup authentication to our private repository
+## Setup local authentication
 
 To run Composer locally and pull in all the packages required for the website, you need to be able to connect to both our private repository and ACF PRO's repository. This requires authentication to be setup (one time only).
 
