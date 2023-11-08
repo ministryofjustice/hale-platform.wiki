@@ -1,18 +1,10 @@
-## Setup local authentication
+## Setup local authentication via Composer
 
-To run Composer locally and pull in all the packages required for the website, you need to be able to connect to both our private repository and ACF PRO's repository. This requires authentication to be setup (one time only).
+Login to [1Password](https://ministryofjustice.1password.eu/vaults/337zof7icdyvrr2nygqb5nfkti/allitems/ngwimtojsveqi3e4khvgi6o6ya)(Private Packagist and ACF Pro secrets). Get the `username`, `token` and `licence key` from the secrets.
 
-Our private repository is [https://packagist.com/orgs/mojwb](https://packagist.com/orgs/mojwb).
+Run, `composer config --global --auth http-basic.repo.packagist.com <username> <token>` to authenticate your machine to Private Packagist (packagist.com).
 
-To add the correct authentication you can use Composers built in command. This updates your auth.json.
-
-1. Login to 1Password and get the `username`, `token` and `licence key` for the below. Then run the two composer config commands:
-
-1. Authenticate to packagist.com
-`composer config --global --auth http-basic.repo.packagist.com <username> <token>`
-
-2. Authenticate to ACF PRO
-`composer config --global --auth http-basic.connect.advancedcustomfields.com <LICENCE KEY> https://hale-platform-prod.apps.live.cloud-platform.service.justice.gov.uk`
+Run, `composer config --global --auth http-basic.connect.advancedcustomfields.com <LICENCE KEY> https://hale-platform-prod.apps.live.cloud-platform.service.justice.gov.uk` to authenticate your machine to the ACF PRO private repo.
 
 ## Run locally using Docker
 Make sure you have the `.env.local` file with correct .env vars in the root of 
