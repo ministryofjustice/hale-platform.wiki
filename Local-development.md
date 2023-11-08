@@ -1,8 +1,12 @@
-## Setup authentication to our private repository (https://packagist.com/orgs/mojwb)
+## Setup authentication to our private repository
 
-This requires adding two authentications to your auth.json (that is generated automatically by Composer).You do this by running the following commands and once added you don't have to add it again.
+To run Composer locally and pull in all the packages required for the website, you need to be able to connect to both our private repository and ACF PRO's repository. This requires authentication to be setup (one time only).
 
-You can find the `username`, `token` and `licence key` for the below, in our 1Password account.
+Our private repository is [https://packagist.com/orgs/mojwb](https://packagist.com/orgs/mojwb).
+
+To add the correct authentication you can use Composers built in command. This updates your auth.json.
+
+1. Login to 1Password and get the `username`, `token` and `licence key` for the below. Then run the two composer config commands:
 
 1. Authenticate to packagist.com
 `composer config --global --auth http-basic.repo.packagist.com <username> <token>`
