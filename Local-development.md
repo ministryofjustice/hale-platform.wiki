@@ -27,9 +27,9 @@ We need access on our local machine to our private plugins and themes.
 
 Login to [1Password](https://ministryofjustice.1password.eu/vaults/337zof7icdyvrr2nygqb5nfkti/allitems/ngwimtojsveqi3e4khvgi6o6ya) - Private Packagist and ACF Pro secrets. Get the `username`, `token` and `licence key` from the secrets.
 
-Run, `composer config --global --auth http-basic.repo.packagist.com <username> <token>` to authenticate your machine to Private Packagist (packagist.com).
+Run `composer config --global --auth http-basic.repo.packagist.com <username> <token>` to authenticate your machine to Private Packagist (packagist.com).
 
-Run, `composer config --global --auth http-basic.connect.advancedcustomfields.com <licence key> <domain>` to authenticate your machine to the ACF PRO private repo.
+Run `composer config --global --auth http-basic.connect.advancedcustomfields.com <licence key> <domain>` to authenticate your machine to the ACF PRO private repo.
 
 ## Create, install TLS certs
 1. Run `brew install mkcert` to install the mkcert app.
