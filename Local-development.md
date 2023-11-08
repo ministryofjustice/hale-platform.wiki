@@ -46,7 +46,9 @@ this repository.
 2. Run `make build`. This builds the images required and all assets. **WARNING** this wipes any previous install.
 3. Run `make run` to launch the site on [https://hale.docker](https://hale.docker)
 
-## Themes and plugins
+## Developing on themes and plugins
 WordPress themes and plugins are loaded as part of the Docker image build. They
 are pulled into the build using PHP's Composer dependancy manager. To add or
 remove plugins, modify the composer.json file in the root of this directory.
+
+Once the site is up and running to edit files and push them to GitHub, you need to clone the theme or plugin into the `/wordpress/wp-content` directory so that they are being used by the local Docker site.
