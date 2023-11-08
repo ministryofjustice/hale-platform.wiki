@@ -42,9 +42,9 @@ Run `composer config --global --auth http-basic.connect.advancedcustomfields.com
 Make sure you have the `.env.local` file with correct env vars in the root of 
 this repository.
 
-2. Run `dory up` - Make sure to run this command from within the root of the hale-platform repository (it uses the .dory config file).
-3. Run `make build`. This builds the images required and all assets.
-4. Run `make run` to launch the site on [https://hale.docker](https://hale.docker)
+1. Run `dory up` - Make sure to run this command from within the root of the hale-platform repository (it uses the .dory config file).
+2. Run `make build`. This builds the images required and all assets.
+3. Run `make run` to launch the site on [https://hale.docker](https://hale.docker)
 
 ## Themes and Plugins
 WordPress themes and plugins are loaded as part of the Docker image build. They
