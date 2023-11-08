@@ -29,25 +29,22 @@ Run, `composer config --global --auth http-basic.repo.packagist.com <username> <
 
 Run, `composer config --global --auth http-basic.connect.advancedcustomfields.com <licence key> <domain>` to authenticate your machine to the ACF PRO private repo.
 
-## Create and install TLS certs
+## Create, install TLS certs
 1. Run `brew install mkcert` to install the mkcert app.
 2. Run `mkdir -r /bin/certs` in the root of this repository, to create a new /certs folder in the bin/ directory.
 3. In the /certs folder run `mkcert hale.docker` to create the certificates.
 4. Run `mkcert -install` to apply certificates to your mac.
-5. Make sure Dory is running `Dory up`.
-6. Run `Make build`, to build the image and pull in the new cert pem files.
-7. Go to your browser at the URL https://hale.docker
+5. Run `Make build`, to build the image and pull in the new cert pem files.
 
 ## Run locally using Docker
-Make sure you have the `.env.local` file with correct .env vars in the root of 
-this repository
+Make sure you have the `.env.local` file with correct env vars in the root of 
+this repository.
 
-1. Create and install local TLS certs so the site runs on https.
-2. Run `Dory up` from within this repository.
+2. Run `dory up` - Make sure to run this command from within the root of the hale-platform repository (it uses the .dory config file).
 3. Run `make build`. This builds the images required and all assets.
-4. Run `make run` to launch the site on https://hale.docker
+4. Run `make run` to launch the site on [https://hale.docker](https://hale.docker)
 
-## Themes and Plugins.
+## Themes and Plugins
 WordPress themes and plugins are loaded as part of the Docker image build. They
 are pulled into the build using PHP's Composer dependancy manager. To add or
 remove plugins, modify the composer.json file in the root of this directory.
