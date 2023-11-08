@@ -43,10 +43,10 @@ Make sure you have the `.env.local` file with correct env vars in the root of
 this repository.
 
 1. Run `dory up` - Make sure to run this command from within the root of the hale-platform repository (it uses the .dory config file).
-2. Run `make build`. This builds the images required and all assets.
+2. Run `make build`. This builds the images required and all assets. **WARNING** this wipes any previous install.
 3. Run `make run` to launch the site on [https://hale.docker](https://hale.docker)
 
-## Themes and Plugins
+## Themes and plugins
 WordPress themes and plugins are loaded as part of the Docker image build. They
 are pulled into the build using PHP's Composer dependancy manager. To add or
 remove plugins, modify the composer.json file in the root of this directory.
