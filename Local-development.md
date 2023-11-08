@@ -1,6 +1,6 @@
 ## Setup local authentication via Composer
 
-Login to [1Password](https://ministryofjustice.1password.eu/vaults/337zof7icdyvrr2nygqb5nfkti/allitems/ngwimtojsveqi3e4khvgi6o6ya)(Private Packagist and ACF Pro secrets). Get the `username`, `token` and `licence key` from the secrets.
+Login to [1Password](https://ministryofjustice.1password.eu/vaults/337zof7icdyvrr2nygqb5nfkti/allitems/ngwimtojsveqi3e4khvgi6o6ya) - Private Packagist and ACF Pro secrets. Get the `username`, `token` and `licence key` from the secrets.
 
 Run, `composer config --global --auth http-basic.repo.packagist.com <username> <token>` to authenticate your machine to Private Packagist (packagist.com).
 
