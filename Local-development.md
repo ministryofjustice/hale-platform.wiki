@@ -1,4 +1,16 @@
-# Run locally using Docker
+## Setup authentication to our private repository (https://packagist.com/orgs/mojwb)
+
+This requires adding two authentications to your auth.json (that is generated automatically by Composer).You do this by running the following commands and once added you don't have to add it again.
+
+You can find the `username`, `token` and `licence key` for the below, in our 1Password account.
+
+1. Authenticate to packagist.com
+`composer config --global --auth http-basic.repo.packagist.com <username> <token>`
+
+2. Authenticate to ACF PRO
+`composer config --global --auth http-basic.connect.advancedcustomfields.com <LICENCE KEY> https://hale-platform-prod.apps.live.cloud-platform.service.justice.gov.uk`
+
+## Run locally using Docker
 Make sure you have the `.env.local` file with correct .env vars in the root of 
 this repository
 
