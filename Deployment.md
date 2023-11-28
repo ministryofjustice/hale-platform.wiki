@@ -30,7 +30,7 @@ In your terminal run `helm list`. You should see a timestamp that corresponds to
 
 1. Push the development branch in the Hale repo to github.  
 3. Switch to the `demo` branch of this repo.
-4. Edit the `composer.json` file: Change to `"ministryofjustice/wp-hale": "dev-[branch name]",` which is on line 38 at time of writing.
+4. Edit the `composer.json` file: Change to `"ministryofjustice/hale": "dev-[branch name]",` which is on line 42 at time of writing.
 5.  Make an empty commit in the `demo` branch using the command `git commit --allow-empty -m "<message>" `
   - e.g. `git commit --allow-empty -m "Accordion changes demo deploy" `
 6. To continue work on the development branch, you will need to re-clone the Hale repo and pick up from where you left off. 
