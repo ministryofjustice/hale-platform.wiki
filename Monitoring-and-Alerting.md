@@ -16,8 +16,12 @@ To add a site to Pingdom you require the following information.
 
 Browse to the [pingdom.tf](https://github.com/ministryofjustice/cloud-platform-environments/blob/main/namespaces/live.cloud-platform.service.justice.gov.uk/hale-platform-prod/resources/pingdom.tf) and add a new line at the bottom of the locals block and enter like the example below.
 
+`"magistrates-recruitment" = { host = "magistrates.judiciary.uk", url = "/" }`
+
+
+
 If you would like to remove a site from Pingdom. Remove the line that corresponds to the site you would like to remove.
 Raise a PR with the Cloud Platform Team and your changes will take effect.
-`"magistrates-recruitment" = { host = "magistrates.judiciary.uk", url = "/" }`
+
 
 # Prometheus
