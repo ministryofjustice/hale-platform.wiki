@@ -22,7 +22,7 @@ In your terminal run `helm list`. You should see a timestamp that corresponds to
 1. Make sure plugin or hale theme has changes merged into that repo's main branch.
 2. Make sure the version has been updated and new release created.
 4. Make an empty commit in the `main` branch using the command `git commit --allow-empty -m "<message>" `
-  - e.g. `git commit --allow-empty -m "Hale version 3.10.1 deploy" `
+  - e.g. `git commit --allow-empty -m "Hale version x.y.z deploy" `
 5. If pushing to production, you will need to approve manually the deployment from staging to production in GitActions.
 
 
