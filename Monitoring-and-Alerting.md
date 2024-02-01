@@ -25,3 +25,13 @@ Raise a PR with the Cloud Platform Team and your changes will take effect.
 
 
 # Prometheus
+We currently use Prometheus to monitor the infrastructure thats runs the service that is currently hosted in Cloud Platform. We are monitoring each of the namespaces for any disruption to the pods whether that is crash looping, not enough memory/cpu or have a mismatched deployment. If any of these alarms are triggered, an alert will be sent to the slack channel detailing the affected namespace and pod for investigation. 
+
+## Config
+To configure the alerts in prometheus, each namespace in the cloud platform contains a prometheus yaml file that specifies each event that is monitored. New events can be added to this file and when PR with the platform, terraform will apply the new alerts.
+
+# GOV.UK Notify
+We use GOV.UK notify to support our sending of emails from the platform for things like password resets. It is essential for our service to know of any issues to this in a timely fashion.
+
+## Subscribing to alerts
+GOV.UK notify offers us to receive alerts via a webhook so we created a new one and provided this to GOV.UK notify and so now if there is any service disruption, we will get an alert in our alerts channel.
