@@ -1,6 +1,6 @@
 We manage a number of domains for our sites on the hale platform. 
 
-All our domains can be found in our [fsaddas](https://github.com/ministryofjustice/hale-platform/blob/main/helm_deploy/wordpress/templates/ingress.yaml).
+All our domains can be found in our [ingress file](https://github.com/ministryofjustice/hale-platform/blob/main/helm_deploy/wordpress/templates/ingress.yaml).
 
 
 ## Troubleshooting
