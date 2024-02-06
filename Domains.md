@@ -4,7 +4,7 @@ All our domains can be found in our [ingress file](https://github.com/ministryof
 
 ## Add a new domain
 
-1. Add the domain and TLC record to the CloudPlatforms Environments repo.
+1. Add the TLC record and DNS zone route53 file to the CloudPlatforms Environments repo.
 2. When you're ready to go "live", add the domain to our ingress file (in both sections the cert and route).
 
 ## Add subdomain
