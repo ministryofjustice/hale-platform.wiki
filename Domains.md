@@ -8,7 +8,7 @@ All our domains can be found in our [ingress file](https://github.com/ministryof
 
 For examples in this guide the example site id will be 'examplesite'. You would replace this with your own unique id when adding a new domain.
 
-1. Create a new route-53 file in the resources directory of the hale-platform-prod namespace. eg. examplesite-route53.tf
+1. Create a new route-53 file in the resources directory the namespace. eg. examplesite-route53.tf
 
 2. Copy the following code into this new route file
 
@@ -43,7 +43,23 @@ resource "kubernetes_secret" "examplesite_route53_zone_sec" {
 
 4. Replace the url on line 2 with the domain you wish to add
 
-When you're ready to go "live", add the domain to our ingress file (in both sections the cert and route).
+### Generate Certificates
+
+Add the domain (with and without www) to the certificates file e.g. [hale-platform-prod certificate file](https://github.com/ministryofjustice/cloud-platform-environments/blob/main/namespaces/live.cloud-platform.service.justice.gov.uk/hale-platform-prod/resources/certificates.tf)
+
+For example 
+
+``
+ "examplesite.uk" = "examplesite"
+ "www.examplesite.uk" = "examplesite-www"
+``
+Keep note of the certificate names eg. "examplesite-www" as you will need them for the ingress file changes.
+
+Please note the certificates required the domain to be pointing to the cloud platforms name servers to validate
+
+### When you are ready for the domain to go live
+
+Add the domain to the [ingress file](https://github.com/ministryofjustice/hale-platform/blob/main/helm_deploy/wordpress/templates/ingress.yaml) (in both sections the cert and route).
 
 ## Add subdomain
 
