@@ -61,16 +61,29 @@ Please note the certificates required the domain to be pointing to the cloud pla
 
 Add the domain to the [ingress file](https://github.com/ministryofjustice/hale-platform/blob/main/helm_deploy/wordpress/templates/ingress.yaml) (in both sections the cert and route).
 
-Example code
+Example code for cert
 
 ```
   - hosts:
-    - www.ccrc.gov.uk
+    - www.examplesite.uk
     secretName: examplesite-www-cert
-
 ```
 Note the secretName is same name given in the certificates file appended with '-cert'
 
+Example code for route
+
+```
+  - host: www.examplesite.uk
+    http:
+      paths:
+      - path: /
+        pathType: ImplementationSpecific
+        backend:
+          service:
+            name: wordpress
+            port:
+              number: 8080
+```
 ## Add subdomain
 
 If we manage the domain in CloudPlatforms, we can make use of their wildcard subdomain policy and add our own subdomain. For example, https://cym.victimandwitnessinformation.org.uk/ . Steps to do this:
