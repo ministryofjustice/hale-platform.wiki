@@ -2,7 +2,7 @@
 
 If you look at the [composer file](https://github.com/ministryofjustice/hale-platform/blob/main/composer.json) you will all in house custom theme and plugins are pulled into the docker image by composer from private packagist
 
-## Adding a new github repo to private packgist
+## Adding a new package to private packgist
 
 Make sure your new github repo has a composer.json defining the package
 
