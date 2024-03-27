@@ -4,8 +4,46 @@ All our domains can be found in our [ingress file](https://github.com/ministryof
 
 ## Add a new domain
 
-1. Add the TLC record and DNS zone route53 file to the CloudPlatforms Environments repo.
-2. When you're ready to go "live", add the domain to our ingress file (in both sections the cert and route).
+### Add the route53 file to the CloudPlatforms Environments repo
+
+For examples the example site id will be 'examplesite'. You would replace this with your own unique id when adding a new domain.
+
+1. Create a new route-53 file in the resources directory of the hale-platform-prod namespace. eg. examplesite-route53.tf
+
+2. Copy the following code into this new route file
+
+```
+resource "aws_route53_zone" "examplesite_route53_zone" {
+  name = "examplesite.uk"
+
+  tags = {
+    business-unit          = var.business_unit
+    application            = var.application
+    is-production          = var.is_production
+    environment-name       = var.environment
+    owner                  = var.team_name
+    infrastructure-support = var.infrastructure_support
+  }
+}
+
+resource "kubernetes_secret" "examplesite_route53_zone_sec" {
+  metadata {
+    name      = "examplesite-route53-zone-output"
+    namespace = var.namespace
+  }
+
+  data = {
+    zone_id = aws_route53_zone.examplesite_route53_zone.zone_id
+  }
+}
+
+```
+
+3. Replace the example site id with the correct site id on lines 1, 14, 16 and 21
+
+4. Replace the url on line 2 with the domain you wish to add
+
+When you're ready to go "live", add the domain to our ingress file (in both sections the cert and route).
 
 ## Add subdomain
 
