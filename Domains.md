@@ -91,6 +91,22 @@ If we manage the domain in CloudPlatforms, we can make use of their wildcard sub
 1. Add the wildcard TLS cert in CloudPlatforms - hale-platform-prod . *You don't need to add its own DNS zone route53 file as it will use the parent. 
 2. Add it into our ingress file for the platform.
 
+## How to add a DNS Record
+
+DNS Records are added to route53 files in the namespace. For example:
+
+```
+resource "aws_route53_record" "examplesite_route53_mx_record_mail" {
+  zone_id = aws_route53_zone.examplesite_route53_zone.zone_id
+  name    = "mail.examplesite.uk"
+  type    = "MX"
+  ttl     = "3600"
+  records = ["10 mail1.examplesite.uk", "10 mail2.examplesite.uk", "10 mail3.examplesite.uk", "10 mail4.examplesite.uk"]
+}
+```
+
+Make sure to check that the zone_id is correct
+
 ## Troubleshooting
 
 Make sure you don't use too long a string in your record!
