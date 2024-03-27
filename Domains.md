@@ -6,7 +6,7 @@ All our domains can be found in our [ingress file](https://github.com/ministryof
 
 ### Add the route53 file to the CloudPlatforms Environments repo
 
-For examples the example site id will be 'examplesite'. You would replace this with your own unique id when adding a new domain.
+For examples in this guide the example site id will be 'examplesite'. You would replace this with your own unique id when adding a new domain.
 
 1. Create a new route-53 file in the resources directory of the hale-platform-prod namespace. eg. examplesite-route53.tf
 
