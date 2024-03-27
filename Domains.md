@@ -45,14 +45,14 @@ resource "kubernetes_secret" "examplesite_route53_zone_sec" {
 
 ### Generate Certificates
 
-Add the domain (with and without www) to the certificates file e.g. [hale-platform-prod certificate file](https://github.com/ministryofjustice/cloud-platform-environments/blob/main/namespaces/live.cloud-platform.service.justice.gov.uk/hale-platform-prod/resources/certificates.tf)
+Add the domain (with and without www) to the certificates file e.g. [hale-platform-prod certificates file](https://github.com/ministryofjustice/cloud-platform-environments/blob/main/namespaces/live.cloud-platform.service.justice.gov.uk/hale-platform-prod/resources/certificates.tf)
 
 For example 
 
-``
+```
  "examplesite.uk" = "examplesite"
  "www.examplesite.uk" = "examplesite-www"
-``
+```
 Keep note of the certificate names eg. "examplesite-www" as you will need them for the ingress file changes.
 
 Please note the certificates required the domain to be pointing to the cloud platforms name servers to validate
@@ -60,6 +60,16 @@ Please note the certificates required the domain to be pointing to the cloud pla
 ### When you are ready for the domain to go live
 
 Add the domain to the [ingress file](https://github.com/ministryofjustice/hale-platform/blob/main/helm_deploy/wordpress/templates/ingress.yaml) (in both sections the cert and route).
+
+Example code
+
+```
+  - hosts:
+    - www.ccrc.gov.uk
+    secretName: examplesite-www-cert
+
+```
+Note the secretName is same name given in the certificates file appended with '-cert'
 
 ## Add subdomain
 
