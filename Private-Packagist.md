@@ -45,6 +45,24 @@ While in the subrepo click add package then Organization Packages
 
 Select the package and press the 'Add selected packages' button
 
+### Setup Webhook
+
+When a package is changed in github we need these changes to be pushed to private packagist for example we need latest release of a plugin in packagist.
+
+Github communicates with private packagist by a web hook but this needs to be setuo.
+
+If you go into the main info page (within private packagist) about the package you have just added you should see the following message where a url will replace [web-hook-url].
+
+```
+This package doesn't support the automatic setup of webhooks. Set up a hook doing a POST request to [web-hook-url]
+```
+
+Copy this url as you will need this to setup the webhook in github.
+
+![github settings webhooks](https://cloud-platform-e218f50a4812967ba1215eaecede923f.s3.amazonaws.com/uploads/2024/03/Screenshot-2024-03-28-at-09.54.30.png)
+
+Go the settings then webhooks in your package's github repo. Click the add webhook button
+
 
 
 
