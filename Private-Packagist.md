@@ -61,7 +61,9 @@ Copy this url as you will need this to setup the webhook in github.
 
 ![github settings webhooks](https://cloud-platform-e218f50a4812967ba1215eaecede923f.s3.amazonaws.com/uploads/2024/03/Screenshot-2024-03-28-at-09.54.30.png)
 
-Go the settings then webhooks in your package's github repo. Click the add webhook button
+Go the settings then webhooks in your package's github repo. Click the add webhook button.
+
+
 
 
 
