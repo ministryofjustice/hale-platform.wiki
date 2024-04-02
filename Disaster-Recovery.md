@@ -13,7 +13,7 @@ You need to rollback to the version you would like to go back to.
 ## I want to restore my database to a previous snapshot
 Snapshots are currently taken daily and can also be manually taken whenever necessary
 
-1. 1. Get the `db-instance-identifier` of the DB instance you want to restore, using the Cloud Platform CLI;
+1. Get the `db-instance-identifier` of the DB instance you want to restore, using the Cloud Platform CLI;
 `cloud-platform decode-secret -n hale-platform-env -s rds-instance-output`
 
 2. Look for a line containing ‘rds_instance_address’ E.g `cloud-platform-gffgfg.hthf.eu-west-2.rds.amazonaws.com`
