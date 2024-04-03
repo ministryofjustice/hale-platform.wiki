@@ -67,7 +67,7 @@ Go the settings then webhooks in your package's github repo. Click the add webho
 
 Add your [web-hook-url] to the payload url box. Leave the 'content type' and secret as default
 
-On "Which events would you like to trigger this webhook?". Select Let me select individual events.
+On "Which events would you like to trigger this webhook?". Select 'Let me select individual events'.
 
 Then select the following events
 
@@ -77,7 +77,7 @@ Then select the following events
 * Releases
 * Repositories
 
-Make sure the active box is ticket and click the 'Add webhook' button.
+Make sure the active box is ticked and click the 'Add webhook' button.
 
 
 
