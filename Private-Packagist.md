@@ -65,7 +65,7 @@ Go the settings then webhooks in your package's github repo. Click the add webho
 
 ![Webhook setup](https://cloud-platform-e218f50a4812967ba1215eaecede923f.s3.amazonaws.com/uploads/2024/03/Screenshot-2024-03-28-at-09.56.42.png)
 
-Add your [web-hook-url] to the payload url box. Leave the 'content type' and secret as default
+Add your [web-hook-url] to the payload url field. Leave the 'content type' and secret as default
 
 On "Which events would you like to trigger this webhook?". Select 'Let me select individual events'.
 
