@@ -63,7 +63,21 @@ Copy this url as you will need this to setup the webhook in github.
 
 Go the settings then webhooks in your package's github repo. Click the add webhook button.
 
+![Webhook setup](https://cloud-platform-e218f50a4812967ba1215eaecede923f.s3.amazonaws.com/uploads/2024/03/Screenshot-2024-03-28-at-09.56.42.png)
 
+Add your [web-hook-url] to the payload url box. Leave the 'content type' and secret as default
+
+On "Which events would you like to trigger this webhook?". Select Let me select individual events.
+
+Then select the following events
+
+* Branch or tag creation
+* Branch or tag deletion
+* Pushes
+* Releases
+* Repositories
+
+Make sure the active box is ticket and click the 'Add webhook' button.
 
 
 
