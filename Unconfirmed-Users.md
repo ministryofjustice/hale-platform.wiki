@@ -1,0 +1,1 @@
+Whena. new user is added to the the platform they are sent an email with confirmation link. 
