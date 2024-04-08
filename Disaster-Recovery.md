@@ -35,6 +35,14 @@ Snapshots are currently taken daily and can also be manually taken whenever nece
 
 9. If that is different to what is set for your RDS, update your RDS manifest to include the actual db_allocated_storage by adding
 `db_allocated_storage = "<the actual value you got from the above cli command>"`
+***
 
+## I want to take a RDS snapshot
+Automated snapshots are taken as per the environments schedule. Use the below if you would like to take a manual snapshot.
+1. Connect to the service pod in the environment you would like to snapshot
+`$ kubectl exec -n $namespace --stdin --tty $pod_name -- /bin/sh`
+
+2. Run the following to create a snapshot
+```aws rds create-db-snapshot --db-instance-identifier <your-rds-db-identifier> --db-snapshot-identifier <snapshot name>```
 
 
