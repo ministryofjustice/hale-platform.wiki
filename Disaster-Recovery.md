@@ -26,7 +26,7 @@ Snapshots are currently taken daily and can also be manually taken whenever nece
 
 5. Update the rds.tf in cloud-platform-environments and the hale environment you would like to restore to.
 
-6. Add the line `snapshot_identifier = "rds:cloud-platform-gffgfg.hthf-2024-03-20-06-18"`
+6. Add the line `snapshot_identifier = "cloud-platform-gffgfg.hthf-2024-03-20-06-18"`
 
 7. Your RDS `db_allocated_storage` will be autoscaled to maximum of 10000 by default unless you have set to specific number. Hence, the actual db_allocated_storage may be higher than what is set as default(10).
 
@@ -35,6 +35,15 @@ Snapshots are currently taken daily and can also be manually taken whenever nece
 
 9. If that is different to what is set for your RDS, update your RDS manifest to include the actual db_allocated_storage by adding
 `db_allocated_storage = "<the actual value you got from the above cli command>"`
+
+
+10. In the PR add a file called APPLY_PIPELINE_SKIP_THIS_NAMESPACE in the root of the namespace
+
+11. Reach out to the cloud platform team using #ask-cloud-platform stating that you would like to invoke DR and you are restoring a DB to a snapshot. They need to rename the old one to allow the new one to be created with the same name and permissions.
+
+12. You will then be notified to merge your PR which will then recreate the DB with the same name and state from the snapshot.
+
+13. Confirm with CP that the restore has been successful so they can clear up the old DBs.
 ***
 
 ## I want to take a RDS snapshot
