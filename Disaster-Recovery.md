@@ -13,6 +13,7 @@ You need to rollback to the version you would like to go back to.
 ***
 
 ## I want to restore my database to a previous snapshot
+### April 2024 - 34 mins to recreate DB from snapshot
 Snapshots are currently taken daily and can also be manually taken whenever necessary
 
 1. Get the `db-instance-identifier` of the DB instance you want to restore, using the Cloud Platform CLI;
