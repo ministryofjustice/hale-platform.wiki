@@ -1,6 +1,12 @@
 # Runbooks
 ## Cloud Platform Support regarding a DR
+See following for CP on call process [link](https://user-guide.cloud-platform.service.justice.gov.uk/documentation/reference/operational-processes.html#our-on-call-process)
+
+***
+
 See following [link](https://user-guide.cloud-platform.service.justice.gov.uk/documentation/other-topics/cloud-platform-disaster-recovery.html#cloud-platform-disaster-recovery) for user guide info. The following [link](https://user-guide.cloud-platform.service.justice.gov.uk/documentation/other-topics/cloud-platform-disaster-recovery.html#other-aws-managed-resources:~:text=in%20your%20namespace.-,How%20do%20I%20access%20these%20services%20if%20we%20have%20a%20problem%20or%20if%20we%20have%20any%20questions%3F,-During%20normal%20working) indicates how we access DR services from Cloud platform team.
+
+***
 
 ## I want to restore a file to a previous version
 You need to rollback to the version you would like to go back to.
@@ -54,5 +60,4 @@ Automated snapshots are taken as per the environments schedule. Use the below if
 
 2. Run the following to create a snapshot
 ```aws rds create-db-snapshot --db-instance-identifier <your-rds-db-identifier> --db-snapshot-identifier <snapshot name>```
-
 
