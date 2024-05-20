@@ -28,6 +28,10 @@ Both containers are official DockerHub images but have been modified to work wit
 - [NGINX](https://github.com/ministryofjustice/hale-platform/blob/main/nginx.dockerfile)
 - [WordPress](https://github.com/ministryofjustice/hale-platform/blob/main/wp.dockerfile)
 
+## Web Application Firewall (WAF)
+
+Hale Platform uses a WAF to filter and monitor http traffic to the platform. Further information can be found in CloudPlatforms [WAF guidance documentation](https://user-guide.cloud-platform.service.justice.gov.uk/documentation/networking/modsecurity.html#modsecurity-web-application-firewall).
+
 ## Microservices
 
 See what [microservices](https://github.com/ministryofjustice/hale-platform/wiki/Microservices) we run alongside this application.
