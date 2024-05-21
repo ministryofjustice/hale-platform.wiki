@@ -22,7 +22,7 @@
 ```
 ## Authentication needed to run locally:
 
-* CloudPlatform k8s cluster
+* CloudPlatform [k8s cluster](https://user-guide.cloud-platform.service.justice.gov.uk/documentation/getting-started/kubectl-config.html)
 * Hale platform namespace (via GitHub jotw group)
 * Packagist token via Composer auth.json
 * ACF token via Composer auth.json
