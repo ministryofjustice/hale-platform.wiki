@@ -42,7 +42,8 @@ Run `composer config --global --auth http-basic.connect.advancedcustomfields.com
 2. Run `mkdir -r /bin/certs` in the root of this repository, to create a new /certs folder in the bin/ directory.
 3. In the /certs folder run `mkcert hale.docker` to create the certificates.
 4. Run `mkcert -install` to apply certificates to your mac.
-5. Run `Make build`, to build the image and pull in the new cert pem files.
+
+Make sure to run `make run` after these steps to ensure the certs get pulled into the Docker container and used.
 
 ## Install Dory (Reverse proxy for running a domain locally)
 
