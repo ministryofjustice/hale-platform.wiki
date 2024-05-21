@@ -61,7 +61,7 @@ Once you have the above setup and configured, follow the steps below.
 2. Run `make build`. This builds the images required and all assets. **WARNING** this wipes any previous install.
 3. Run `make run` to launch the site on [https://hale.docker](https://hale.docker)
 
-Optional
+### Optional
 If you have additional params you want to pass the build, you can put them in a `.env.local` file in the root of 
 this repository.
 
