@@ -37,6 +37,8 @@ Run `composer config --global --auth http-basic.repo.packagist.com <composer use
 
 Run `composer config --global --auth http-basic.connect.advancedcustomfields.com <licence key> <domain>` to authenticate your machine to the ACF PRO private repo.
 
+If these commands don't work, you can try adding manually to .composer/auth.json
+
 ## Create, install TLS certs
 1. Run `brew install mkcert` to install the mkcert app.
 2. Run `mkdir -r /bin/certs` in the root of this repository, to create a new /certs folder in the bin/ directory.
