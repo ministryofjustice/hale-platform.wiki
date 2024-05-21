@@ -31,11 +31,11 @@
 
 We need access on our local machine to our private plugins and themes when we run `make build`.
 
-Login to [1Password](https://ministryofjustice.1password.eu/vaults/337zof7icdyvrr2nygqb5nfkti/allitems/ngwimtojsveqi3e4khvgi6o6ya) - Private Packagist and ACF Pro secrets. Get the `composer username`, `token` and `licence key` from the secrets.
+1. Login to [1Password](https://ministryofjustice.1password.eu/vaults/337zof7icdyvrr2nygqb5nfkti/allitems/ngwimtojsveqi3e4khvgi6o6ya) - Private Packagist and ACF Pro secrets. Get the `composer username`, `token` and `licence key` from the secrets.
 
-Run `composer config --global --auth http-basic.repo.packagist.com <composer username> <token>` to authenticate your machine to Private Packagist (packagist.com).
+2. Run `composer config --global --auth http-basic.repo.packagist.com <composer username> <token>` to authenticate your machine to Private Packagist (packagist.com).
 
-Run `composer config --global --auth http-basic.connect.advancedcustomfields.com <licence key> <domain>` to authenticate your machine to the ACF PRO private repo.
+3. Run `composer config --global --auth http-basic.connect.advancedcustomfields.com <licence key> <domain>` to authenticate your machine to the ACF PRO private repo.
 
 If these commands don't work, you can try adding manually to .composer/auth.json
 
@@ -70,5 +70,5 @@ WordPress themes and plugins are loaded as part of the Docker image build. They
 are pulled into the build using PHP's Composer dependancy manager. To add or
 remove plugins, modify the composer.json file in the root of this directory.
 
-## Clone the repos you wish to edit
+### Clone the repos you wish to edit
 Once the site is up and running, if you want to edit code and push it to GitHub, you will need to replace the plugin or theme with a git cloned version. These cloned repositories will be wiped out whenever you run `make build` so make sure any changes are pushed to the remote branch on GitHub.
