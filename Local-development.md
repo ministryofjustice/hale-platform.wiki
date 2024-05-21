@@ -48,6 +48,8 @@ Run `composer config --global --auth http-basic.connect.advancedcustomfields.com
 
 `brew install dory`
 
+Further info can be found on the [github.com/FreedomBen/dory](https://github.com/FreedomBen/dory) page.
+
 ## Run locally using Docker
 Make sure you have the `.env.local` file with correct env vars in the root of 
 this repository.
