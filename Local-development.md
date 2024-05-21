@@ -20,8 +20,14 @@
    \`""""""""""""""""`/  \ \__)   \
     `""""""""""""""""`    '========'
 ```
+## Authentication needed to run locally:
 
-## Authenticate local machine to private repositories
+* CloudPlatform k8s cluster
+* Hale platform namespace (via GitHub jotw group)
+* Packagist token via Composer auth.json
+* ACF token via Composer auth.json
+
+## Private repositories
 
 We need access on our local machine to our private plugins and themes.
 
