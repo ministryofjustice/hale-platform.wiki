@@ -52,16 +52,21 @@ Make sure to run `make run` after these steps to ensure the certs get pulled int
 Further info can be found on the [github.com/FreedomBen/dory](https://github.com/FreedomBen/dory) page.
 
 ## Run locally using Docker
-Make sure you have the `.env.local` file with correct env vars in the root of 
-this repository.
+
+Once you have the above setup and configured, follow the steps below.
 
 1. Run `dory up` - Make sure to run this command from within the root of the hale-platform repository (it uses the .dory config file).
 2. Run `make build`. This builds the images required and all assets. **WARNING** this wipes any previous install.
 3. Run `make run` to launch the site on [https://hale.docker](https://hale.docker)
+
+Optional
+If you have additional params you want to pass the build, you can put them in a `.env.local` file in the root of 
+this repository.
 
 ## Developing on themes and plugins
 WordPress themes and plugins are loaded as part of the Docker image build. They
 are pulled into the build using PHP's Composer dependancy manager. To add or
 remove plugins, modify the composer.json file in the root of this directory.
 
-Once the site is up and running to edit files and push them to GitHub, you need to clone the theme or plugin into the `/wordpress/wp-content` directory so that they are being used by the local Docker site. These cloned repositories will be wiped out whenever you run `make build` so make sure any changes are pushed to the remote branch on GitHub.
+## Clone the repos you wish to edit
+Once the site is up and running, if you want to edit code and push it to GitHub, you will need to replace the plugin or theme with a git cloned version. These cloned repositories will be wiped out whenever you run `make build` so make sure any changes are pushed to the remote branch on GitHub.
