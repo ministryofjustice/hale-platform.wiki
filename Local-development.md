@@ -27,9 +27,9 @@
 * Packagist token via Composer auth.json
 * ACF token via Composer auth.json
 
-## Private repositories
+## Allow access to private repositories
 
-We need access on our local machine to our private plugins and themes.
+We need access on our local machine to our private plugins and themes when we run `make build`.
 
 Login to [1Password](https://ministryofjustice.1password.eu/vaults/337zof7icdyvrr2nygqb5nfkti/allitems/ngwimtojsveqi3e4khvgi6o6ya) - Private Packagist and ACF Pro secrets. Get the `composer username`, `token` and `licence key` from the secrets.
 
