@@ -71,4 +71,4 @@ are pulled into the build using PHP's Composer dependancy manager. To add or
 remove plugins, modify the composer.json file in the root of this directory.
 
 ### Clone the repos you wish to edit
-Once the site is up and running, if you want to edit code and push it to GitHub, you will need to replace the plugin or theme with a git cloned version. These cloned repositories will be wiped out whenever you run `make build` so make sure any changes are pushed to the remote branch on GitHub.
+Once the site is up and running, if you want to edit code and push it to GitHub, you will need to replace the plugin or theme files with a git cloned version. These cloned repositories will be wiped out whenever you run `make build` so make sure any changes are pushed to the remote branch on GitHub.
