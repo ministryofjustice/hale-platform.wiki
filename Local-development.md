@@ -38,6 +38,10 @@ Run `composer config --global --auth http-basic.connect.advancedcustomfields.com
 4. Run `mkcert -install` to apply certificates to your mac.
 5. Run `Make build`, to build the image and pull in the new cert pem files.
 
+## Install Dory (Reverse proxy for running a domain locally)
+
+`brew install dory`
+
 ## Run locally using Docker
 Make sure you have the `.env.local` file with correct env vars in the root of 
 this repository.
