@@ -2,7 +2,7 @@
 
 Maintaining security standards for Hale Platform, a web application, involves a comprehensive approach to safeguard against vulnerabilities and ensure data protection. 🔒✅
 
-Here are key practices to follow:
+Our key practices:
 
 #### 1. **Regular Security Audits**
 Conduct regular security audits to identify and address potential vulnerabilities. This includes code reviews, penetration testing, and vulnerability assessments to ensure the application is resilient against attacks (Cymulate report). 
