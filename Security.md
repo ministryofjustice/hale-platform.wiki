@@ -8,7 +8,7 @@ Our key practices:
 Conduct regular security audits to identify and address potential vulnerabilities. This includes code reviews, penetration testing, and vulnerability assessments to ensure the application is resilient against attacks (Cymulate report). 
 
 #### 2. **Secure Development Practices**
-Adopt secure coding practices to minimise risks from the development phase. Implement input validation, output encoding, and avoid using insecure functions. Ensure that all developers are trained in secure coding techniques.
+Adopt secure coding practices to minimise risks from the development phase. Implement input validation, output encoding, and avoid using insecure functions. Ensure that all developers are trained in secure coding techniques. Log and securely manage deployment to the platform.
 
 #### 3. **Authentication and Authorisation**
 Implement robust authentication mechanisms. Ensure proper authorisation checks are in place to prevent unauthorised access to sensitive data and functionalities.
@@ -20,7 +20,7 @@ Encrypt sensitive data both in transit and at rest. Use industry-standard encryp
 Keep the platform and its dependencies up to date with the latest security patches. Regularly update third-party libraries and frameworks (WordPress) to mitigate risks from known vulnerabilities.
 
 #### 6. **Monitoring and Logging**
-Establish [comprehensive monitoring](https://github.com/ministryofjustice/hale-platform/wiki/Monitoring-and-Alerting) and logging mechanisms to detect and respond to suspicious activities. Analyse logs regularly to identify and mitigate potential security threats. We use an industry leading [WAF](https://github.com/ministryofjustice/hale-platform/wiki#web-application-firewall-waf) in front of our platform and have monitoring of the ingress/egress running though. We also log deployment out to our platform.
+Establish [comprehensive monitoring](https://github.com/ministryofjustice/hale-platform/wiki/Monitoring-and-Alerting) and logging mechanisms to detect and respond to suspicious activities. Analyse logs regularly to identify and mitigate potential security threats. We use an industry leading [WAF](https://github.com/ministryofjustice/hale-platform/wiki#web-application-firewall-waf) in front of our platform and have monitoring of the ingress/egress running though.
 
 #### 7. **Incident Response Plan**
 Develop and maintain an incident response plan to address security breaches promptly. This should include steps for containment, eradication, recovery, and post-incident analysis.
