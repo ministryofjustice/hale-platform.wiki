@@ -1,6 +1,6 @@
 ### Maintaining Security Standards for Hale Platform
 
-Maintaining security standards for Hale Platform, a web application, involves a comprehensive approach to safeguard against vulnerabilities and ensure data protection. 🔒✅
+Maintaining security standards for Hale Platform, a web application, involves a comprehensive approach to safeguard against vulnerabilities and ensure data protection, with a focus on proportionality. This means implementing security measures that are appropriate to the level of risk and the sensitivity of the data being protected, ensuring a balanced approach that avoids both over-securing and under-securing the platform. 🔒✅
 
 Our key practices:
 
