@@ -8,7 +8,7 @@ Our key practices:
 Conduct regular security audits to identify and address potential vulnerabilities. This includes code reviews, penetration testing, and vulnerability assessments to ensure the application is resilient against attacks (Cymulate report). 
 
 #### 2. **Secure Development Practices**
-Adopt secure coding practices to minimise risks from the development phase. Implement input validation, output encoding, and avoid using insecure functions. Ensure that all developers are trained in secure coding techniques. Log and securely manage access control and deployment to the platform.
+Adopt secure coding practices to minimise risks from the development phase. Implement input validation, output encoding, and avoid using insecure functions. Ensure that all developers are trained in secure coding techniques. Log and securely manage access control when deploying to the platform.
 
 #### 3. **Authentication and Authorisation**
 Implement robust authentication mechanisms. Ensure proper authorisation checks are in place to prevent unauthorised access to sensitive data and functionalities.
