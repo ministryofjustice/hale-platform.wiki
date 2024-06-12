@@ -23,7 +23,7 @@ Keep the platform and its dependencies up to date with the latest security patch
 [Comprehensive monitoring](https://github.com/ministryofjustice/hale-platform/wiki/Monitoring-and-Alerting) and logging mechanisms have been setup to detect and respond to suspicious activities. Analyse logs regularly to identify and mitigate potential security threats. We use an industry leading [WAF](https://github.com/ministryofjustice/hale-platform/wiki#web-application-firewall-waf) in front of our platform and have monitoring of the ingress/egress running though.
 
 #### 7. **Incident Response Plan**
-Develop and maintain an incident response plan to address security breaches promptly. This should include steps for containment, eradication, recovery, and post-incident analysis.
+An incident response plan has been developed to address security breaches promptly. This should include steps for containment, eradication, recovery, and post-incident analysis.
 
 #### 8. **User Education**
 Educate users about security best practices, such as recognising phishing attempts and using strong, unique passwords. User training can significantly reduce the risk of security incidents caused by human error.
