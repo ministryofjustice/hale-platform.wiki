@@ -2,10 +2,10 @@
 
 Maintaining security standards for Hale Platform, a web application, involves a comprehensive approach to safeguard against vulnerabilities and ensure data protection. We take a proportionate security approach, implementing measures that are appropriate to the level of risk and the sensitivity of the data being protected. 🔒✅
 
-Our key practices:
+Our security standards code of practice on the platform:
 
 #### 1. **Regular Security Audits**
-Conduct regular security audits to identify and address potential vulnerabilities. This includes code reviews, penetration testing, and vulnerability assessments to ensure the application is resilient against attacks (Cymulate report). 
+To conduct regular security audits to identify and address potential vulnerabilities. This includes code reviews, penetration testing, and vulnerability assessments to ensure the application is resilient against attacks (Cymulate report). 
 
 #### 2. **Secure Development Practices**
 Adopt secure coding practices to minimise risks from the development phase. Implement input validation, output encoding, and avoid using insecure functions. Ensure that all developers are trained in secure coding techniques. Log and securely manage access control when deploying to the platform.
@@ -20,7 +20,7 @@ Encrypt sensitive data both in transit and at rest. Use industry-standard encryp
 Keep the platform and its dependencies up to date with the latest security patches. Regularly update third-party libraries and frameworks (WordPress) to mitigate risks from known vulnerabilities.
 
 #### 6. **Monitoring and Logging**
-Establish [comprehensive monitoring](https://github.com/ministryofjustice/hale-platform/wiki/Monitoring-and-Alerting) and logging mechanisms to detect and respond to suspicious activities. Analyse logs regularly to identify and mitigate potential security threats. We use an industry leading [WAF](https://github.com/ministryofjustice/hale-platform/wiki#web-application-firewall-waf) in front of our platform and have monitoring of the ingress/egress running though.
+[Comprehensive monitoring](https://github.com/ministryofjustice/hale-platform/wiki/Monitoring-and-Alerting) and logging mechanisms have been setup to detect and respond to suspicious activities. Analyse logs regularly to identify and mitigate potential security threats. We use an industry leading [WAF](https://github.com/ministryofjustice/hale-platform/wiki#web-application-firewall-waf) in front of our platform and have monitoring of the ingress/egress running though.
 
 #### 7. **Incident Response Plan**
 Develop and maintain an incident response plan to address security breaches promptly. This should include steps for containment, eradication, recovery, and post-incident analysis.
