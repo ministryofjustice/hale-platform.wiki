@@ -63,11 +63,12 @@ Automated snapshots are taken as per the environments schedule. Use the below if
 
 ## I want to restore individual tables in the database
 Using the Cloud Platform, it is possible to create a new database with the data from a snapshot. 
-1. Identify the snapshot you would like the RDS instance to be created from
-2. Create a new RDS-temp.tf file in the cloud platform namespace you would like to run this in
-3. Copy the contents of the existing RDS.tf file to this new file
-4. Change the module names have unique names, for example change ```module "rds" {``` to ```module "rds-temp" {```
-5. Ensure you change the references in the rest of this file to call the new module name
-6. Add a ```snapshot_identifier``` field containing the snapshot you would like to use
-7. Add an ```is_migration = true``` to this file
-8. Make a PR and go through the approvals in Cloud Platform.
+1. Take a current snapshot of the database 
+2. Identify the snapshot you would like the RDS instance to be created from
+3. Create a new RDS-temp.tf file in the cloud platform namespace you would like to run this in
+4. Copy the contents of the existing RDS.tf file to this new file
+5. Change the module names have unique names, for example change ```module "rds" {``` to ```module "rds-temp" {```
+6. Ensure you change the references in the rest of this file to call the new module name
+7. Add a ```snapshot_identifier``` field containing the snapshot you would like to use
+8. Add an ```is_migration = true``` to this file
+9. Make a PR and go through the approvals in Cloud Platform.
