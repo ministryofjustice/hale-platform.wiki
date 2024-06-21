@@ -77,7 +77,7 @@ Using the Cloud Platform, it is possible to create a new database with the data 
 12. Create a new port forward connection container which will allow you to use your local machine to interface with the cloud platform RDS instance.
 ```
 kubectl \
-  -n hale-platform-dev \
+  -n <namespace> \
   run port-forward-pod \
   --image=ministryofjustice/port-forward \
   --port=5432 \
@@ -88,7 +88,7 @@ kubectl \
 13. Open the port forwarding container using the following
 ```
 kubectl \
-  -n hale-platform-dev \
+  -n <namespace> \
   port-forward \
   port-forward-pod 5432:5432
 ```
@@ -97,4 +97,9 @@ Host: ```127.0.0.1```\
 Username: ```Found in the secret in step 10```\
 Password: ```Found in the secret in step 10```\
 Port: ```5432```
-15. 
+15. Click File > Export. Ensure that SQL is selected at the top of the screen
+16. Select S C and D columns for every table belonging to the site you want to restore and click export.
+17. Repeat Steps 10-14 changing to the database you would like to restore to
+18. Click File > Import. Choose the .sql file you saved earlier and import.
+19. Ensure the site is working and make sure whatever needed to be replaced was replaced.
+20. You can now clean up your environment.
