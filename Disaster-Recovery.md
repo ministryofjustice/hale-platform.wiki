@@ -72,3 +72,29 @@ Using the Cloud Platform, it is possible to create a new database with the data 
 7. Add a ```snapshot_identifier``` field containing the snapshot you would like to use
 8. Add an ```is_migration = true``` to this file
 9. Make a PR and go through the approvals in Cloud Platform.
+10. Retrieve the credentials for the newly created RDS instance ```cloud-platform decode-secret -n hale-platform-dev -s rds-temp-instance-output```
+11. You will now need to connect to this database to export the tables relating to the site you want to restore.
+12. Create a new port forward connection container which will allow you to use your local machine to interface with the cloud platform RDS instance.
+```
+kubectl \
+  -n hale-platform-dev \
+  run port-forward-pod \
+  --image=ministryofjustice/port-forward \
+  --port=5432 \
+  --env="REMOTE_HOST=rds_instance_address" \
+  --env="LOCAL_PORT=5432" \
+  --env="REMOTE_PORT=3306"
+```
+13. Open the port forwarding container using the following
+```
+kubectl \
+  -n hale-platform-dev \
+  port-forward \
+  port-forward-pod 5432:5432
+```
+14. Launch Sequel Pro and login with the below credentials\
+Host: ```127.0.0.1```\
+Username: ```Found in the secret in step 10```\
+Password: ```Found in the secret in step 10```\
+Port: ```5432```
+15. 
