@@ -66,4 +66,6 @@ Most of secrets/variables for each environment are named the same where possible
 | WORDPRESS_SECURE_AUTH_KEY_FILE  | Secret    | Manual           |
 | WORDPRESS_SECURE_AUTH_SALT_FILE | Secret    | Manual           |
 | ENV_TYPE                        | Variable  | Manual           |
+| AVATURE_FEED_USERNAME           | Secret    | Manual           |
+| AVATURE_FEED_PASSWORD           | Secret    | Manual           |
 
