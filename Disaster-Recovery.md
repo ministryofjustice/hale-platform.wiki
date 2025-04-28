@@ -103,3 +103,15 @@ Port: ```5432```
 18. Click File > Import. Choose the .sql file you saved earlier and import.
 19. Ensure the site is working and make sure whatever needed to be replaced was replaced.
 20. You can now clean up your environment.
+
+***
+
+## Auth0 is not working
+If we do experience a problem with auth0, this will not impact the front-end experience for visitors, unless the site operates behind a login, such as an intranet.  The problem we would have is editors would be unable to make changes to sites.
+
+1. Check the status of Auth0 using the [Status](https://status.auth0.com/ ) page
+2. Check if we can logon
+3. If Auth0 sign in page still exists, navigate to backup URL to access site via traditional WordPress logon. If the traditional Wordpress login screen is present you can continue
+4. Login using known username and password that exists on WordPress DB
+5. Deactivate Plugin
+6. All accounts that use the identity providers will need passwords reset. Comms to send out to include link to password reset
