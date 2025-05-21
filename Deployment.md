@@ -72,12 +72,12 @@ Most of secrets/variables for each environment are named the same where possible
 | AVATURE_FEED_PASSWORD           | Secret    | *Manual          | Might be deleted, no longer needed |
 |  ---                            |    ---    | ---              | --- |
 | ACF_PRO_LICENSE                 | Secret    | Manual           |  |
+| ACF_PASSWORD                    | Secret    | Manual           | To rotate needs licence key change |
+| ACF_USER                        | Secret    | Manual           | To rotate needs licence key change |
 | PROD_ECR_REGION                 | Secret    | Generated        |  |
 | PROD_ECR_REPO                   | Secret    | Generated        |  |
 | PROD_ECR_ROLE_TO_ASSUME         | Secret    | Generated        |  |
 | WB_CONFIG                       | Secret    | Manual           |  |
-| ACF_PASSWORD                    | Secret    | Manual           | To rotate needs licence key change |
-| ACF_USER                        | Secret    | Manual           | To rotate needs licence key change |
 | ALERT_SLACK_WEBHOOK_URL         | Secret    | Manual           |  |
 | COMPOSER_PASS                   | Secret    | Manual           |  |
 | COMPOSER_USER                   | Secret    | Manual           |  |
