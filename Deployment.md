@@ -50,8 +50,8 @@ Most of secrets/variables for each environment are named the same where possible
 | KUBE_CLUSTER                    | Secret    | Generated        |  |
 | KUBE_NAMESPACE                  | Secret    | Generated        |  |
 | KUBE_TOKEN                      | Secret    | Generated        |  |
-| S3_UPLOADS_BUCKET               | Secret    | Manual           |  |
-| S3_UPLOADS_REGION               | Secret    | Manual           |  |
+| S3_UPLOADS_BUCKET               | Secret    | Manual           | Maybe should be a variable? |
+| S3_UPLOADS_REGION               | Secret    | Manual           | Maybe should be a variable? |
 | WORDPRESS_ADMIN_EMAIL           | Secret    | Manual           | Initial setup user |
 | WORDPRESS_ADMIN_PASSWORD        | Secret    | Manual           | Initial setup user |
 | WORDPRESS_ADMIN_USER            | Secret    | Manual           | Initial setup user |
