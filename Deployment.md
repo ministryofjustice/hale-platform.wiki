@@ -70,7 +70,7 @@ Most of secrets/variables for each environment are named the same where possible
 | ENV_TYPE                        | Variable  | Manual           |  |
 | AVATURE_FEED_USERNAME           | Secret    | Manual           | Might be deleted, no longer needed |
 | AVATURE_FEED_PASSWORD           | Secret    | *Manual          | Might be deleted, no longer needed |
-|                                 |           |                  |  |
+|  ---                            |    ---    | ---              | --- |
 | ACF_PRO_LICENSE                 | Secret    | Manual           |  |
 | PROD_ECR_REGION                 | Secret    | Generated        |  |
 | PROD_ECR_REPO                   | Secret    | Generated        |  |
@@ -81,5 +81,5 @@ Most of secrets/variables for each environment are named the same where possible
 | ALERT_SLACK_WEBHOOK_URL         | Secret    | Manual           |  |
 | COMPOSER_PASS                   | Secret    | Manual           |  |
 | COMPOSER_USER                   | Secret    | Manual           |  |
-| PACKAGIST_PASSWORD              | Secret    | Manual           | Expires every May 20th |
+| PACKAGIST_PASSWORD              | Secret    | Manual           | Expires every May (around 20th) |
 | PACKAGIST_USER                  | Secret    | Manual           |  |
