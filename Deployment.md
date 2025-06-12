@@ -42,42 +42,115 @@ Most of secrets/variables for each environment are named the same where possible
 
 "*" These secrets need to be base64 when added to GitActions. Take the secret and run it through `echo -n "supersecretpassword" | base64`. Any password that has special characters need to be entered as base64.
 
-| Secret/Variable Name            | Type      | Generated/Manual | Category | Notes     |
+| Secret/Variable Name            | Type      | Generated/Manual | Notes     |
 | -------------                   | --------- | ---------        | --------- |
-| ECR_NAME                        | Secret    | Generated        |  | |
-| ECR_URL                         | Secret    | Generated        |  | |
-| KUBE_CERT                       | Secret    | Generated        |  | |
-| KUBE_CLUSTER                    | Secret    | Generated        |  | |
-| KUBE_NAMESPACE                  | Secret    | Generated        |  | |
-| KUBE_TOKEN                      | Secret    | Generated        |  | |
-| S3_UPLOADS_BUCKET               | Secret    | Manual           |  | Maybe should be a variable? |
-| S3_UPLOADS_REGION               | Secret    | Manual           |  | Maybe should be a variable? |
-| WORDPRESS_ADMIN_EMAIL           | Secret    | Manual           |  | Initial setup user |
-| WORDPRESS_ADMIN_PASSWORD        | Secret    | Manual           |  | Initial setup user |
-| WORDPRESS_ADMIN_USER            | Secret    | Manual           |  | Initial setup user |
-| WORDPRESS_AUTH_KEY_FILE         | Secret    | *Manual          |  | |
-| WORDPRESS_AUTH_SALT_FILE        | Secret    | *Manual          |  | |
-| WORDPRESS_DB_HOST               | Secret    | Manual           |  | |
-| WORDPRESS_DB_NAME               | Secret    | Manual           |  | |
-| WORDPRESS_DB_PASSWORD           | Secret    | Manual           |  | |
-| WORDPRESS_DB_USER               | Secret    | Manual           |  | |
-| WORDPRESS_LOGGED_IN_KEY_FILE    | Secret    | *Manual          |  | |
-| WORDPRESS_LOGGED_IN_SALT_FILE   | Secret    | *Manual          |  | |
-| WORDPRESS_NONCE_KEY_FILE        | Secret    | *Manual          |  | |
-| WORDPRESS_NONCE_SALT_FILE       | Secret    | *Manual          |  | |
-| WORDPRESS_SECURE_AUTH_KEY_FILE  | Secret    | *Manual          |  | |
-| WORDPRESS_SECURE_AUTH_SALT_FILE | Secret    | *Manual          |  | |
-| ENV_TYPE                        | Variable  | Manual           |  | |
-| AVATURE_FEED_USERNAME           | Secret    | Manual           |  | Might be deleted, no longer needed |
-| AVATURE_FEED_PASSWORD           | Secret    | *Manual          |  | Might be deleted, no longer needed |
-|  ---                            |    ---    | ---              |  | --- |
+| ECR_NAME                        | Secret    | Generated        |  |
+| ECR_URL                         | Secret    | Generated        |  |
+| KUBE_CERT                       | Secret    | Generated        |  |
+| KUBE_CLUSTER                    | Secret    | Generated        |  |
+| KUBE_NAMESPACE                  | Secret    | Generated        |  |
+| KUBE_TOKEN                      | Secret    | Generated        |  |
+| S3_UPLOADS_BUCKET               | Secret    | Manual           | Maybe should be a variable? |
+| S3_UPLOADS_REGION               | Secret    | Manual           | Maybe should be a variable? |
+| WORDPRESS_ADMIN_EMAIL           | Secret    | Manual           | Initial setup user |
+| WORDPRESS_ADMIN_PASSWORD        | Secret    | Manual           | Initial setup user |
+| WORDPRESS_ADMIN_USER            | Secret    | Manual           | Initial setup user |
+| WORDPRESS_AUTH_KEY_FILE         | Secret    | *Manual          |  |
+| WORDPRESS_AUTH_SALT_FILE        | Secret    | *Manual          |  |
+| WORDPRESS_DB_HOST               | Secret    | Manual           |  |
+| WORDPRESS_DB_NAME               | Secret    | Manual           |  |
+| WORDPRESS_DB_PASSWORD           | Secret    | Manual           |  |
+| WORDPRESS_DB_USER               | Secret    | Manual           |  |
+| WORDPRESS_LOGGED_IN_KEY_FILE    | Secret    | *Manual          |  |
+| WORDPRESS_LOGGED_IN_SALT_FILE   | Secret    | *Manual          |  |
+| WORDPRESS_NONCE_KEY_FILE        | Secret    | *Manual          |  |
+| WORDPRESS_NONCE_SALT_FILE       | Secret    | *Manual          |  |
+| WORDPRESS_SECURE_AUTH_KEY_FILE  | Secret    | *Manual          |  |
+| WORDPRESS_SECURE_AUTH_SALT_FILE | Secret    | *Manual          |  |
+| ENV_TYPE                        | Variable  | Manual           |  |
+| AVATURE_FEED_USERNAME           | Secret    | Manual           | Might be deleted, no longer needed |
+| AVATURE_FEED_PASSWORD           | Secret    | *Manual          | Might be deleted, no longer needed |
+|  ---                            |    ---    | ---              | --- |
 | ACF_PRO_LICENSE                 | Secret    | Manual           |  |
-| ACF_PASSWORD                    | Secret    | Manual           |  | To rotate needs licence key change |
-| ACF_USER                        | Secret    | Manual           |  | To rotate needs licence key change |
-| PROD_ECR_REGION                 | Secret    | Generated        |  | |
-| PROD_ECR_REPO                   | Secret    | Generated        |  | |
-| PROD_ECR_ROLE_TO_ASSUME         | Secret    | Generated        |  | |
-| WB_CONFIG                       | Secret    | Manual           |  | |
-| ALERT_SLACK_WEBHOOK_URL         | Secret    | Manual           |  | |
-| PACKAGIST_PASSWORD              | Secret    | Manual           |  | Expires every May (around 20th) |
-| PACKAGIST_USER                  | Secret    | Manual           |  | |
+| ACF_PASSWORD                    | Secret    | Manual           | To rotate needs licence key change |
+| ACF_USER                        | Secret    | Manual           | To rotate needs licence key change |
+| PROD_ECR_REGION                 | Secret    | Generated        |  |
+| PROD_ECR_REPO                   | Secret    | Generated        |  |
+| PROD_ECR_ROLE_TO_ASSUME         | Secret    | Generated        |  |
+| WB_CONFIG                       | Secret    | Manual           |  |
+| ACF_PASSWORD                    | Secret    | Manual           | To rotate needs licence key change |
+| ACF_USER                        | Secret    | Manual           | To rotate needs licence key change |
+| ALERT_SLACK_WEBHOOK_URL         | Secret    | Manual           |  |
+| PACKAGIST_PASSWORD              | Secret    | Manual           | Expires every May (around 20th) |
+| PACKAGIST_USER                  | Secret    | Manual           |  |
+
+
+### Accessing secrets in a namespace
+
+1. Make sure you are in the right namespace and have access to the CP cluster.
+
+2. Run `kubectl get secrets` this should list all the secrets in the namespace
+
+3. Secrets are grouped together so you will need to know which group the secret you are looking is. Guidance on this is provided by below.
+
+4. Decode the secrets using the command `cloud-platform decode-secret -s %secrets group name% `
+
+### Finding Secrets
+Below is a list of CP secret types and where to find them
+
+CP Secret - ECR:  can be found by decoding ecr-repo secret
+
+CP Secret - Service account: can be found by decoding cd-serviceaccount-token secret
+
+CP Secret - RDS: can be found by decoding rds-instance-output secret
+
+CP Secret - S3: can be found by decoding s3-bucket-output secret
+
+CP Secret - Hidden: can NOT be found in namespace and is only used for github action
+
+WB Secret: can be found by decoding hale-wp-secrets
+
+WB Deployment Secret: can NOT be found in namespace and is only used for github action. These should be in the teams onepassword account.
+
+Alert Secret: can be found by decoding alert-secrets
+
+It is important to note that if they are multiple secrets with similar names use the one with the highest number
+
+### Cloud Platform Secrets
+
+Cloud Platform secrets are generated when a namespace or resource is created on cloud platform. Some of these secrets are automatically added to a github repo when a namespace is linked to a github repo. These are listed as 'Generated' on the secrets table above. 
+
+### Website Builder Secrets
+
+These secrets are manually added to the github repo. 
+
+WB Secret - SALTS - these can be refreshed using this [online tool](https://api.wordpress.org/secret-key/1.1/salt/)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
