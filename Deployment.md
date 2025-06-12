@@ -42,47 +42,42 @@ Most of secrets/variables for each environment are named the same where possible
 
 "*" These secrets need to be base64 when added to GitActions. Take the secret and run it through `echo -n "supersecretpassword" | base64`. Any password that has special characters need to be entered as base64.
 
-| Secret/Variable Name            | Type      | Generated/Manual | Notes     |
-| -------------                   | --------- | ---------        | --------- |
-| ECR_NAME                        | Secret    | Generated        |  |
-| ECR_URL                         | Secret    | Generated        |  |
-| KUBE_CERT                       | Secret    | Generated        |  |
-| KUBE_CLUSTER                    | Secret    | Generated        |  |
-| KUBE_NAMESPACE                  | Secret    | Generated        |  |
-| KUBE_TOKEN                      | Secret    | Generated        |  |
-| S3_UPLOADS_BUCKET               | Secret    | Manual           | Maybe should be a variable? |
-| S3_UPLOADS_REGION               | Secret    | Manual           | Maybe should be a variable? |
-| WORDPRESS_ADMIN_EMAIL           | Secret    | Manual           | Initial setup user |
-| WORDPRESS_ADMIN_PASSWORD        | Secret    | Manual           | Initial setup user |
-| WORDPRESS_ADMIN_USER            | Secret    | Manual           | Initial setup user |
-| WORDPRESS_AUTH_KEY_FILE         | Secret    | *Manual          |  |
-| WORDPRESS_AUTH_SALT_FILE        | Secret    | *Manual          |  |
-| WORDPRESS_DB_HOST               | Secret    | Manual           |  |
-| WORDPRESS_DB_NAME               | Secret    | Manual           |  |
-| WORDPRESS_DB_PASSWORD           | Secret    | Manual           |  |
-| WORDPRESS_DB_USER               | Secret    | Manual           |  |
-| WORDPRESS_LOGGED_IN_KEY_FILE    | Secret    | *Manual          |  |
-| WORDPRESS_LOGGED_IN_SALT_FILE   | Secret    | *Manual          |  |
-| WORDPRESS_NONCE_KEY_FILE        | Secret    | *Manual          |  |
-| WORDPRESS_NONCE_SALT_FILE       | Secret    | *Manual          |  |
-| WORDPRESS_SECURE_AUTH_KEY_FILE  | Secret    | *Manual          |  |
-| WORDPRESS_SECURE_AUTH_SALT_FILE | Secret    | *Manual          |  |
-| ENV_TYPE                        | Variable  | Manual           |  |
-| AVATURE_FEED_USERNAME           | Secret    | Manual           | Might be deleted, no longer needed |
-| AVATURE_FEED_PASSWORD           | Secret    | *Manual          | Might be deleted, no longer needed |
-|  ---                            |    ---    | ---              | --- |
-| ACF_PRO_LICENSE                 | Secret    | Manual           |  |
-| ACF_PASSWORD                    | Secret    | Manual           | To rotate needs licence key change |
-| ACF_USER                        | Secret    | Manual           | To rotate needs licence key change |
-| PROD_ECR_REGION                 | Secret    | Generated        |  |
-| PROD_ECR_REPO                   | Secret    | Generated        |  |
-| PROD_ECR_ROLE_TO_ASSUME         | Secret    | Generated        |  |
-| WB_CONFIG                       | Secret    | Manual           |  |
-| ACF_PASSWORD                    | Secret    | Manual           | To rotate needs licence key change |
-| ACF_USER                        | Secret    | Manual           | To rotate needs licence key change |
-| ALERT_SLACK_WEBHOOK_URL         | Secret    | Manual           |  |
-| PACKAGIST_PASSWORD              | Secret    | Manual           | Expires every May (around 20th) |
-| PACKAGIST_USER                  | Secret    | Manual           |  |
+| Secret/Variable Name            | Type      | Generated/Manual | Secret Type     | Notes     |
+| -------------                   | --------- | ---------        | --------- | --------- |
+| ECR_NAME                        | Secret    | Generated        | CP Secret - ECR | |
+| ECR_URL                         | Secret    | Generated        | CP Secret - ECR | |
+| KUBE_CERT                       | Secret    | Generated        | CP Secret - Service account | |
+| KUBE_CLUSTER                    | Secret    | Generated        | CP Secret - Service account | |
+| KUBE_NAMESPACE                  | Secret    | Generated        | CP Secret - Service account | |
+| KUBE_TOKEN                      | Secret    | Generated        | CP Secret - Service account | |
+| S3_UPLOADS_BUCKET               | Secret    | Manual           | CP Secret - S3 | Maybe should be a variable? |
+| S3_UPLOADS_REGION               | Secret    | Manual           | CP Secret - S3  | Maybe should be a variable? not found in namespace secrets |
+| WORDPRESS_ADMIN_EMAIL           | Secret    | Manual           | | Initial setup user | 
+| WORDPRESS_ADMIN_PASSWORD        | Secret    | Manual           | | Initial setup user | 
+| WORDPRESS_ADMIN_USER            | Secret    | Manual           | | Initial setup user | 
+| WORDPRESS_AUTH_KEY_FILE         | Secret    | *Manual          | WB Secret - SALTS | |
+| WORDPRESS_AUTH_SALT_FILE        | Secret    | *Manual          | WB Secret - SALTS | |
+| WORDPRESS_DB_HOST               | Secret    | Manual           | CP Secret - RDS | rds instance endpoint |
+| WORDPRESS_DB_NAME               | Secret    | Manual           | CP Secret - RDS | |
+| WORDPRESS_DB_PASSWORD           | Secret    | Manual           | CP Secret - RDS | |
+| WORDPRESS_DB_USER               | Secret    | Manual           | CP Secret - RDS | |
+| WORDPRESS_LOGGED_IN_KEY_FILE    | Secret    | *Manual          | WB Secret - SALTS | |
+| WORDPRESS_LOGGED_IN_SALT_FILE   | Secret    | *Manual          | WB Secret - SALTS | |
+| WORDPRESS_NONCE_KEY_FILE        | Secret    | *Manual          | WB Secret - SALTS | |
+| WORDPRESS_NONCE_SALT_FILE       | Secret    | *Manual          | WB Secret - SALTS | |
+| WORDPRESS_SECURE_AUTH_KEY_FILE  | Secret    | *Manual          | WB Secret - SALTS | |
+| WORDPRESS_SECURE_AUTH_SALT_FILE | Secret    | *Manual          | WB Secret - SALTS | |
+| ENV_TYPE                        | Variable  | Manual           |  | |
+| ACF_PRO_LICENSE                 | Secret    | Manual           | WB Secret  - ACF | |
+| ACF_PASSWORD                    | Secret    | Manual           | WB Deployment Secret  - ACF | To rotate needs licence key change |
+| ACF_USER                        | Secret    | Manual           | WB Deployment Secret  - ACF | To rotate needs licence key change |
+| PROD_ECR_REGION                 | Secret    | Generated        | CP Secret - Hidden | |
+| PROD_ECR_REPO                   | Secret    | Generated        | CP Secret - Hidden | |
+| PROD_ECR_ROLE_TO_ASSUME         | Secret    | Generated        | CP Secret - Hidden | |
+| WB_CONFIG                       | Secret    | Manual           | WB Secret - Hale Secrets | |
+| ALERT_SLACK_WEBHOOK_URL         | Secret    | Manual           | Alert Secret | |
+| PACKAGIST_PASSWORD              | Secret    | Manual           | WB Deployment Secret  - Packagist  | Expires every May (around 20th) |
+| PACKAGIST_USER                  | Secret    | Manual           | WB Deployment Secret  - Packagist | |
 
 
 ### Accessing secrets in a namespace
