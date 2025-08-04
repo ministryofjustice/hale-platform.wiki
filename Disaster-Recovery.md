@@ -113,5 +113,5 @@ If we do experience a problem with auth0, this will not impact the front-end exp
 2. Check if we can logon
 3. If Auth0 sign in page still exists, navigate to backup URL to access site via traditional WordPress logon. If the traditional Wordpress login screen is present you can continue
 4. Login using known username and password that exists on WordPress DB
-5. Deactivate Plugin
-6. All accounts that use the identity providers will need passwords reset. Comms to send out to include link to password reset
+5. Deactivate Plugin from affected or all sites.
+6. If your Password remained unchanged you will be able to login to WordPress, if you ever changed this password you will need a password reset. Comms to send out to include link to password reset
