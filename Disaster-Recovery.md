@@ -115,3 +115,23 @@ If we do experience a problem with auth0, this will not impact the front-end exp
 4. Login using known username and password that exists on WordPress DB
 5. Deactivate Plugin from affected or all sites.
 6. If your Password remained unchanged you will be able to login to WordPress, if you ever changed this password you will need a password reset. Comms to send out to include link to password reset
+
+***
+
+## Need to invalidate a file in the cache
+There can be occasions where a file gets cached in CloudFront and we need to purge it before the max age is reached so it can retrieve the newest copy of the file from S3
+1. Connect to the service pod in the environment you would like to invalidate the file on
+`$ kubectl exec -n $namespace --stdin --tty $pod_name -- /bin/sh`
+2. Run the following AWS cli command on the service pod
+```
+aws cloudfront create-invalidation \
+  --distribution-id YOUR_DISTRIBUTION_ID \
+  --paths "/css/main.css" "/js/app.js" "/index.html"
+```
+
+3. The invalidation process can take a couple of minutes. You can check its progress by running the following
+```
+aws cloudfront list-invalidations \
+  --distribution-id YOUR_DISTRIBUTION_ID
+```
+4. Distribution IDs are unique to each environment and can be located in developer docs.
