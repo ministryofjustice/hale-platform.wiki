@@ -134,4 +134,4 @@ aws cloudfront create-invalidation \
 aws cloudfront list-invalidations \
   --distribution-id YOUR_DISTRIBUTION_ID
 ```
-4. Distribution IDs are unique to each environment and can be located in developer docs.
+4. Distribution IDs are unique to each environment and can be located in CDN page on the wiki.
