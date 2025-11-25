@@ -1,5 +1,5 @@
 The Hale Platform when deployed to Cloud Platform makes use of AWS CloudFront as a Content Delivery Network. This sits in front of our S3 bucket and caches all files within it.
-The current policy is set to cache files for ...
+The current policy is set to cache files for 24 hours.
 Each environment has its own CDN as shown below.
 
 | DistributionID          | AWS Url      | ARN | Alias    |
