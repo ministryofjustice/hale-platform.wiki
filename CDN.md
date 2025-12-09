@@ -4,7 +4,7 @@ Each environment has its own CDN as shown below.
 
 | DistributionID          | AWS Url      | ARN | Alias    |
 | -------------                   | --------- | ---------        | --------- | 
-| E1DEVF0W52ANEU                      |   d2k6mqgbdeflqf.cloudfront.net    |   arn:aws:cloudfront::754256621582:distribution/E1DEVF0W52ANEU          |   cdn.dev.websitebuilder.service.justice.gov.uk     | 
-|   E1OI0PPQDYJH3A                      |     d347k13hy1ewd0.cloudfront.net     |     arn:aws:cloudfront::754256621582:distribution/E1OI0PPQDYJH3A           |   cdn.staging.websitebuilder.service.justice.gov.uk     | 
-|   E1RVIA7ZFSWURS                      |     d3qkiyretfm1yj.cloudfront.net     |     arn:aws:cloudfront::754256621582:distribution/E1RVIA7ZFSWURS            |        | 
+| E2STM6RJ46DP44                      |     d38hsj3esy0zud.cloudfront.net     |     arn:aws:cloudfront::754256621582:distribution/E2STM6RJ46DP44          |   cdn.dev.websitebuilder.service.justice.gov.uk     | 
+|     EXGOTE48NOM3E                        |       d3tdnz1qdlumr7.cloudfront.net     |     arn:aws:cloudfront::754256621582:distribution/EXGOTE48NOM3E            |   cdn.staging.websitebuilder.service.justice.gov.uk     | 
+|   E1X12N6FAKUF4Y                      |     d10po7lqae3zzc.cloudfront.net     |     arn:aws:cloudfront::754256621582:distribution/E1X12N6FAKUF4Y            |        | 
 |   ES67YMHTVOAOX                       |     d1waln42efcj3o.cloudfront.net     |     arn:aws:cloudfront::754256621582:distribution/ES67YMHTVOAOX            |   cdn.websitebuilder.service.justice.gov.uk     | 
