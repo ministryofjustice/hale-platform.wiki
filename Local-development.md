@@ -37,6 +37,8 @@ We need access on our local machine to our private plugins and themes when we ru
 
 3. Run `composer config --global --auth http-basic.connect.advancedcustomfields.com <licence key> <domain>` to authenticate your machine to the ACF PRO private repo.
 
+4. Run `composer config --global --auth http-basic.packagist.relevanssi.com <username> <password-or-license-key>`
+
 If these commands don't work, you can try adding manually to .composer/auth.json
 
 ## Create, install TLS certs
