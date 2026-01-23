@@ -1,5 +1,5 @@
 **** Deprecated - as of 23/01/26 
-This has been replaced, we are now pulling all our packages from either GitHub or directly from a supported endpoint.
+This has been replaced, we are now pulling all our packages from either GitHub or directly from a supported endpoint. *****
 
 
 If you look at the [composer file](https://github.com/ministryofjustice/hale-platform/blob/main/composer.json) you will all in house custom theme and plugins are pulled into the docker image by composer from private packagist
