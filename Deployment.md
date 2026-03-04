@@ -53,6 +53,7 @@ Most of secrets/variables for each environment are named the same where possible
 | S3_UPLOADS_BUCKET               | Secret    | Manual           | CP Secret - S3 | Maybe should be a variable? |
 | S3_UPLOADS_REGION               | Secret    | Manual           | CP Secret - S3  | Maybe should be a variable? not found in namespace secrets |
 | S3_UPLOADS_BUCKET_URL           | Secret    | Manual           | CP Secret - S3 | Maybe should be a variable? |
+| S3_UPLOADS_OBJECT_ACL           | Secret    | Manual           | CP Secret - S3 | Maybe should be a variable? |
 | WORDPRESS_ADMIN_EMAIL           | Secret    | Manual           | | Initial setup user | 
 | WORDPRESS_ADMIN_PASSWORD        | Secret    | Manual           | | Initial setup user | 
 | WORDPRESS_ADMIN_USER            | Secret    | Manual           | | Initial setup user | 
