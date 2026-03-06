@@ -15,7 +15,7 @@ When running on kubernetes, the key components are made up of:
 
 Server-side caching has been added to the NGINX sidecar configuration. 
 
-![Blank diagram (2)](https://cdn.websitebuilder.service.justice.gov.uk/uploads/2023/09/hale-platform-architecture-overiew.png)
+![Blank diagram (2)](https://cdn.websitebuilder.service.justice.gov.uk/uploads/sites/60/2026/03/hale-platform-architecture-overiew.png)
 
 ## Pod architecture
 
