@@ -19,7 +19,7 @@ Server-side caching has been added to the NGINX sidecar configuration.
 
 ## Pod architecture
 
-![Pods (1)](https://github.com/ministryofjustice/hale-platform/assets/5774481/a694d628-a7b5-4b1c-b69a-c41174bea44b)
+![Pods (1)](https://cdn.websitebuilder.service.justice.gov.uk/uploads/sites/60/2026/07/Website-Builder-Pod-Architecture-Diagram.png)
 
 We use two containers per pod. One is an NGINX sidecar container and second is the WordPress container running PHP-FPM. The NGINX sidecar container is required as it needs to mount in the same directory as WordPress and direct site specific traffic to PHP-FPM running in front of WordPress. We need PHP-FPM as NGINX cannot process PHP natively.
 
