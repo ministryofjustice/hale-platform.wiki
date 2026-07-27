@@ -8,7 +8,7 @@ All our domains can be found in our [ingress file](https://github.com/ministryof
 
 For examples in this guide the example site id will be 'examplesite'. You would replace this with your own unique id when adding a new domain.
 
-1. Create a new route-53 file in the resources directory the namespace. eg. examplesite-route53.tf
+1. Create a new route-53 file in the resources directory the namespace. eg. route53-examplesite.tf
 
 2. Copy the following code into this new route file
 
